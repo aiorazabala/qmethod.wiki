@@ -1,0 +1,75 @@
+This is a step-by-step cookbook to run a full Q methodology analysis with the _qmethod_ package, once you have collected your data. If you already use R, you may be mostly interested in steps 5 and beyond. Please [send your suggestions for improving this document](mailto:aiora.zabala@gmail.com).
+
+***
+
+#### 1. Introduce your data (in an external spreadsheet software)
+1. Structure of the table
+
+_(screenshot of LibreCalc & data here)_
+
+2. Export it into [CSV](http://en.wikipedia.org/wiki/Comma-separated_values) format (highly recommended)
+
+OR, if you have introduced your data in PQMethod, find the ... file and jump to the next step.
+
+***
+
+#### 2. Install R
+* [In Linux](http://cran.r-project.org/bin/linux/)
+* [In Windows](http://cran.r-project.org/bin/windows/base/)
+* [In Mac](http://cran.r-project.org/bin/macosx/)
+
+See full details in [CRAN - R project](http://cran.r-project.org/). If you wish to use a [Graphical User Interface (GUI) for R](http://www.linuxlinks.com/article/20110306113701179/GUIsforR.html) rather than pure command lines, try [R Commander](http://socserv.mcmaster.ca/jfox/Misc/Rcmdr/installation-notes.html), [Deducer](http://www.deducer.org/pmwiki/index.php?n=Main.DownloadingAndInstallingDeducer), [RKWard](http://rkward.sourceforge.net/wiki/Main_Page) or [RStudio](http://www.rstudio.com/). However, all the code you need to know is below.
+
+_(screenshot of R here)_
+
+***
+
+#### 3. Install and load the _qmethod_ package
+Just copy and paste the code below:
+
+`# Install the package (only once)`
+
+`install.packages("qmethod")`
+
+`# Load the package (every time you run R)`
+
+`library(qmethod)`
+
+***
+
+#### 4. Set your working directory
+This is to indicate the location of your files, i.e. the folder where your data is located, and where your results and plots will be written.
+
+`setwd("your_path")`
+
+You should replace `your_path` with the location of your folder, e.g. in **Linux** and **Mac** it will be something like `/home/johnbrown/myQstudy`. In **Windows** it will be something like `C://MyDocuments/MyQStudy`
+
+If you are using a GUI such as R Studio, you can set the working directory by using the menus.
+
+***
+
+#### 4. Import your data into R
+You have a number of options, depending on the format of your data. To import other formats not indicated below (such as SPSS, Excel, or Stata), see [Quick R](http://www.statmethods.net/input/importingdata.html).
+##### a. Import from CSV
+##### b. Import from PQMethod
+##### c. Introduce it manually
+
+***
+
+#### 5. Explore the correlations between Q-sorts and the factor loadings
+##### 1. Correlations between Q-sorts
+##### 2. Factor loadings
+#### 6. Decide whether to do automatic flagging or manual flagging
+#### 7. Decide upon the number of factors to extract
+#### 8. Run the full analysis
+
+`# Create an object called 'results', and put the output of the function qmethod into this object:`
+
+`results <- qmethod(...)`
+
+#### 9. Explore the results
+* Using a plot
+* Reordering the factor scores from highest to lowest, for each factor
+* Looking at the table of distinguishing and consensus
+
+#### 10. Export the results
