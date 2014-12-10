@@ -20,6 +20,6 @@ The functions for each step may be used separately for advanced analysis, for ex
 * A [cookbook of _qmethod_ in progress](https://github.com/aiorazabala/qmethod/wiki/Cookbook-for-qmethod-(draft))
 
 ### Development
-It is developed by [Aiora Zabala](https://www.landecon.cam.ac.uk/directory/aiora-zabala), with contributions by [Maximilian Held](http://www.maxheld.de/). Contributions are most welcome. [Please send us your questions or suggestions](mailto:aiora.zabala@gmail.com).
+The package has been developed by [Aiora Zabala](https://www.landecon.cam.ac.uk/directory/aiora-zabala), now with contributions by [Maximilian Held](http://www.maxheld.de/). Further contributions are most welcome. [Please send us your questions or suggestions](mailto:aiora.zabala@gmail.com).
 
 ![](http://az296.user.srcf.net/qmethod/1boxplot_orig.png)
