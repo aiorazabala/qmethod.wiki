@@ -8,9 +8,9 @@ This package performs the analysis of Q methodology data using principal compone
 
 _(From the reference manual)_
 
-The following steps of the analysis correspond to separate functions: factor loadings for Q-sorts, automatic flagging of Q-sorts (manual flagging is optional), z-scores and factor scores for statements, distinguishing and consensus statements, and general characteristics of the factors. The function _qmethod_ wraps them all.
+> The following steps of the analysis correspond to separate functions: factor loadings for Q-sorts, automatic flagging of Q-sorts (manual flagging is optional), z-scores and factor scores for statements, distinguishing and consensus statements, and general characteristics of the factors. The function _qmethod_ wraps them all.
 
-The functions for each step may be used separately for advanced analysis, for example, for manual flagging. The package includes a function to import data from PQMethod software, to export plain text data for interpretation in two flavours, and to print and plot Q method results.
+> The functions for each step may be used separately for advanced analysis, for example, for manual flagging. The package includes a function to import data from PQMethod software, to export plain text data for interpretation in two flavours, and to print and plot Q method results.
 
 ### Resources
 
@@ -19,7 +19,6 @@ The functions for each step may be used separately for advanced analysis, for ex
 * The [package reference manual](http://cran.r-project.org/web/packages/qmethod/qmethod.pdf)
 * A [cookbook of _qmethod_ in progress](https://github.com/aiorazabala/qmethod/wiki/Cookbook-for-qmethod-(draft))
 
+![](http://az296.user.srcf.net/qmethod/1boxplot_orig.png)
 ### Development
 The package has been developed by [Aiora Zabala](https://www.landecon.cam.ac.uk/directory/aiora-zabala), now with contributions by [Maximilian Held](http://www.maxheld.de/). Further contributions are most welcome. [Please send us your questions or suggestions](mailto:aiora.zabala@gmail.com).
-
-![](http://az296.user.srcf.net/qmethod/1boxplot_orig.png)
