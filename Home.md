@@ -16,7 +16,7 @@ The functions for each step may be used separately for advanced analysis, for ex
 
 * The [package in CRAN, the R repository](http://cran.r-project.org/web/packages/qmethod/index.html)
 * The latest code of the package is in this Github site
-* The [package reference manual in CRAN, the R repository](http://cran.r-project.org/web/packages/qmethod/qmethod.pdf)
+* The [package reference manual](http://cran.r-project.org/web/packages/qmethod/qmethod.pdf)
 * A [cookbook of _qmethod_ in progress](https://github.com/aiorazabala/qmethod/wiki/Cookbook-for-qmethod-(draft))
 
 ### Development
