@@ -11,7 +11,8 @@ This package performs the analysis of Q methodology data using principal compone
 * The [package reference manual in CRAN, the R repository](http://cran.r-project.org/web/packages/qmethod/qmethod.pdf)
 * A cookbook in progress
 
-The following steps of the analysis correspond to separate functions: factor loadings for Q-sorts, automatic flagging of Q-sorts (manual flagging is optional), z-scores and rounded scores for statements, distinguishing and consensus statements, and general characteristics of the factors. The function _qmethod_ wraps them all.
+_(From the reference manual)_
+The following steps of the analysis correspond to separate functions: factor loadings for Q-sorts, automatic flagging of Q-sorts (manual flagging is optional), z-scores and factor scores for statements, distinguishing and consensus statements, and general characteristics of the factors. The function _qmethod_ wraps them all.
 
 The functions for each step may be used separately for advanced analysis, for example, for manual flagging. The package includes a function to import data from PQMethod software, to export plain text data for interpretation in two flavours, and to print and plot Q method results.
 ![](http://az296.user.srcf.net/qmethod/1boxplot_orig.png)
