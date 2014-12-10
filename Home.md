@@ -4,13 +4,7 @@ Q is a methodology to study the distinct perspectives existing within a group, o
 It is used across social, health, and environmental studies. See further in [http://qmethod.org/about](http://qmethod.org/about).
 
 ### Overview
-This package performs the analysis of Q methodology data using principal components analysis and varimax rotation (replaceable by other rotations). These are the existing resources on the package:
-
-* The [package in CRAN, the R repository](http://cran.r-project.org/web/packages/qmethod/index.html)
-* The latest code of the package is in this Github site
-* The [package reference manual in CRAN, the R repository](http://cran.r-project.org/web/packages/qmethod/qmethod.pdf)
-* A [cookbook of _qmethod_ in progress](https://github.com/aiorazabala/qmethod/wiki/Cookbook-for-qmethod-(draft))
-
+This package performs the analysis of Q methodology data using principal components analysis and varimax rotation (replaceable by other rotations).
 
 _(From the reference manual)_
 
@@ -18,6 +12,14 @@ The following steps of the analysis correspond to separate functions: factor loa
 
 The functions for each step may be used separately for advanced analysis, for example, for manual flagging. The package includes a function to import data from PQMethod software, to export plain text data for interpretation in two flavours, and to print and plot Q method results.
 
-It is developed by [Aiora Zabala](https://www.landecon.cam.ac.uk/directory/aiora-zabala), with contributions by [Maximilian Held](http://www.maxheld.de/). [Please send us your questions or suggestions](mailto:aiora.zabala@gmail.com).
+### Resources
+
+* The [package in CRAN, the R repository](http://cran.r-project.org/web/packages/qmethod/index.html)
+* The latest code of the package is in this Github site
+* The [package reference manual in CRAN, the R repository](http://cran.r-project.org/web/packages/qmethod/qmethod.pdf)
+* A [cookbook of _qmethod_ in progress](https://github.com/aiorazabala/qmethod/wiki/Cookbook-for-qmethod-(draft))
+
+### Development
+It is developed by [Aiora Zabala](https://www.landecon.cam.ac.uk/directory/aiora-zabala), with contributions by [Maximilian Held](http://www.maxheld.de/). Contributions are most welcome. [Please send us your questions or suggestions](mailto:aiora.zabala@gmail.com).
 
 ![](http://az296.user.srcf.net/qmethod/1boxplot_orig.png)
