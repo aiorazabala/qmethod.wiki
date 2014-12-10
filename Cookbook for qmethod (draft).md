@@ -27,20 +27,21 @@ _(screenshot of R here)_
 #### 3. Install and load the _qmethod_ package
 Just copy and paste the code below:
 
-`# Install the package (only once)`
-
-`install.packages("qmethod")`
-
-`# Load the package (every time you run R)`
-
-`library(qmethod)`
+```{r}
+# Install the package (only once)
+install.packages("qmethod")
+# Load the package (every time you run R)
+library(qmethod)
+```
 
 ***
 
 #### 4. Set your working directory
 This is to indicate the location of your files, i.e. the folder where your data is located, and where your results and plots will be written.
 
-`setwd("your_path")`
+```{r}
+setwd("your_path")
+```
 
 You should replace `your_path` with the location of your folder, e.g. in **Linux** and **Mac** it will be something like `/home/johnbrown/myQstudy`. In **Windows** it will be something like `C://MyDocuments/MyQStudy`
 
@@ -63,9 +64,10 @@ You have a number of options, depending on the format of your data. To import ot
 #### 7. Decide upon the number of factors to extract
 #### 8. Run the full analysis
 
-`# Create an object called 'results', and put the output of the function qmethod into this object:`
-
-`results <- qmethod(...)`
+```{r}
+# Create an object called 'results', and put the output of the function qmethod into this object:`
+results <- qmethod(...)
+```
 
 #### 9. Explore the results
 * Using a plot
