@@ -15,7 +15,7 @@ _(From the reference manual)_
 ### Resources
 
 * The [package in CRAN, the R repository](http://cran.r-project.org/web/packages/qmethod/index.html)
-* The latest code of the package is in this Github site
+* The latest code of the package is in [this Github site](https://github.com/aiorazabala/qmethod)
 * The [package reference manual](http://cran.r-project.org/web/packages/qmethod/qmethod.pdf)
 * A [cookbook of _qmethod_ in progress](https://github.com/aiorazabala/qmethod/wiki/Cookbook-for-qmethod-(draft))
 
