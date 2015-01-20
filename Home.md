@@ -1,7 +1,7 @@
 ### _qmethod_, an R package to analyse Q methodology data
 
 Q is a methodology to study the distinct perspectives existing within a group, on a topic of interest.
-It is used across social, health, and environmental studies. See further in [http://qmethod.org/about](http://qmethod.org/about).
+It is used across social, health, and environmental studies. See further about the method in [http://qmethod.org/about](http://qmethod.org/about), and a [demo of the package here](https://azabala.shinyapps.io/shinyapps/qmethod.Rmd).
 
 ### Overview
 This package performs the analysis of Q methodology data using principal components analysis and varimax rotation (replaceable by other rotations).
