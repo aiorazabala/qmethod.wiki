@@ -10,6 +10,10 @@ If you already use R, you may be mostly interested in steps 5 and beyond. Please
 
 _(screenshot of LibreCalc & data here)_
 
+If you *do not* have one concatenated table as in the above, but only individual, **raw** Q sorts, you can use the `import.q.sorts` function to build such a matrix with items as rows, and participants as columns.
+For more information, see the page on [data management](data-management).
+
+
 2. Export it into [CSV](http://en.wikipedia.org/wiki/Comma-separated_values) format (highly recommended)
 
 *Or*, if you have introduced your data in PQMethod, find the ... file and jump to the next step.
