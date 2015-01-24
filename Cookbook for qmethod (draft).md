@@ -12,9 +12,7 @@ If you already use R, you may be mostly interested in steps 5 and beyond. Please
   *Or*, if you have introduced your data in PQMethod, find the ... file and jump to the next step.
 
 
-**Notice**:
-
-If you *do not* have one concatenated table as in the above, but only individual, **raw** Q sorts, you can use the `import.q.sorts` function to build such a matrix with items as rows, and participants as columns.
+**Notice**: If you *do not* have one concatenated table as in the above, but only individual, **raw** Q sorts, you can use the `import.q.sorts` function to build such a matrix with items as rows, and participants as columns.
 For more information, see the page on [data management](data-management).
 
 ***
@@ -75,7 +73,7 @@ To import other formats not indicated below (such as SPSS, Excel, or Stata), see
 ##### c. Introduce it manually
 ##### d. Import from Raw Q-Sorts as CSV
 
-You can use the functions `import.q.concourse`, `import.q.sorts`, `import.q.feedback` and `build.q.set` to import everything from raw CSV (and TEX) files from scratch.
+You can use the functions `import.q.concourse`, `import.q.sorts`, `import.q.feedback` and `build.q.set` to import everything from raw CSV (and TEX) files start your project from scratch, and automatically.
 For more information, see the page on [data management](data-management).
 
 ***
