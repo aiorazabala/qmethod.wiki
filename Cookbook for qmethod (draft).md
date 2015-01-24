@@ -7,16 +7,15 @@ If you already use R, you may be mostly interested in steps 5 and beyond. Please
 #### 1. Introduce your data (in an external spreadsheet software)
 
 1. Structure of the table
+  _(screenshot of LibreCalc & data here)_
+2. Export it into [CSV](http://en.wikipedia.org/wiki/Comma-separated_values) format (highly recommended)
+  *Or*, if you have introduced your data in PQMethod, find the ... file and jump to the next step.
 
-_(screenshot of LibreCalc & data here)_
+
+**Notice**:
 
 If you *do not* have one concatenated table as in the above, but only individual, **raw** Q sorts, you can use the `import.q.sorts` function to build such a matrix with items as rows, and participants as columns.
 For more information, see the page on [data management](data-management).
-
-
-2. Export it into [CSV](http://en.wikipedia.org/wiki/Comma-separated_values) format (highly recommended)
-
-*Or*, if you have introduced your data in PQMethod, find the ... file and jump to the next step.
 
 ***
 
@@ -74,6 +73,10 @@ To import other formats not indicated below (such as SPSS, Excel, or Stata), see
 ##### a. Import from CSV
 ##### b. Import from PQMethod
 ##### c. Introduce it manually
+##### d. Import from Raw Q-Sorts as CSV
+
+You can use the functions `import.q.concourse`, `import.q.sorts`, `import.q.feedback` and `build.q.set` to import everything from raw CSV (and TEX) files from scratch.
+For more information, see the page on [data management](data-management).
 
 ***
 
