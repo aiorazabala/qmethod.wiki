@@ -335,7 +335,7 @@ Maintaining such a directory structure and the below file types has a number of 
 - Keep Them **Nested** (but separate).
   To enable *systematic*, and *cumulative* research, Q methodologists may want to store *concourse*, *Q set* (or *Q sample*) and the actual study with *Q sorts* in separate, nested directories.
   Notice that any *given* Q study or Q sort is always defined by a particular Q set (or Q sample), which in turn, is defined by a particular concourse.
-  However, the inverse *does not hold*: several different Q studies may use *the same* concourse or Q set.
+  However, several researchers may *share* the same concourse (but draw a different Q set sample from it), or *share* the same Q set (but use it for a different study).
 - Keep Them Under **Version Control**.
   Version control is highly recommended for any Q study, where concourse items and sample change frequently, but such changes need to be well-documented.
   It is particularly important to have a precise snapshot of the concourse at the time of sampling, and the Q set at the time of Q sort administration.
