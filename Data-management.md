@@ -232,6 +232,95 @@ With all bells and whistles, taken from the `importexample` data shipped with `q
 
 ### File Types
 
+The above directory includes the following different kinds of files:
+
+
+#### Item Feedback Files
+
+This is where you store **item feedback** received from participants.
+
+The idea of these files is that such item feedback may be instructive in later factor interpretations, during which it can be called programmatically.
+
+- Files named after the participant who provided the feedback (or a pseudonom), such as `JohnDoe.csv`
+- Files are `*.csv`, or comma-separated values files, that can be produced in most spreadsheet editors.
+- As per `import.q.feedback` they include columns for the *ID*, *feedback*, and whether said feedback was just a *correction* (such as a typo), which may not be of greater interest to the researcher in later analysis.
+- The first row includes headers.
+- Item feedback is best enclosed in `" "` to allow for commas *within* a piece of feedback.
+
+A file may look like this:
+
+```
+item_id,item_feedback,correction
+i01,"I don't like Asterix and Obelix",FALSE
+i02,"There is a typo here!",TRUE
+```
+
+
+#### Q Sorts Files
+
+This is where you record raw Q sorts, as prepared by participants.
+
+- Files named after the participant who provided the Q sort (or a pseudonom), such as `JohnDoe.csv`
+- Files are `*.csv`, or comma-separated values files, that can be produced in most spreadsheet editors.
+- As per `import.q.sorts` they start with the actual q sorts in the first line (no header).
+- Columns are rank orders from the Q sort (say, `-4` to `+4`), rows are (as in Q sorts) meaningless, and cells include items by their *ID*s.
+
+A very simple file may look like this:
+
+```
+,i01,
+i02,i03,i04
+-1,0,1  # this last line and everything below it will be ignored
+```
+
+
+#### Item Files
+
+This is where you save actual full item wordings.
+
+- Files are named according the item handle, such as `life-with-q.tex`.
+- Item handles (and file names) should not include any special characters or spaces.
+- Items should be saved as `*.tex`, but need not include LaTeX markup –– just text suffices.
+  (see above)
+
+A very simple file may look like this:
+
+```
+And life is not easy for the R-legionaries who bother to read the works of Stephenson and Brown, for these posit actual Q logics of inquiry.
+```
+
+
+#### Additional Files
+
+If manual IDs are used (not recommended), that file may also be saved as a `*.csv*` to enable others to reproduce it.
+Conventions are not important, so as long as the file is correctly read in and modified as expected for input in `import.q.sorts` or `make.cards`.
+
+An ID file may look like this:
+
+```
+ID,handle
+i01,r-dominance
+i02,q-uprising
+i03,small-village
+i04,life-with-q
+i05,video
+```
+
+
+If Q set is a selected from a concourse using structured sampling, that sampling subset may also be saved as a `*.csv`, to enable others to reproduce it.
+Conventions are not important, so as long as the file is correctly read in and modified as expected for input in `build.q.set`.
+An sampling structure file may include arbitrary additional columns, but should include the `item handles`.
+
+A sampling file may look like this:
+
+```
+handle
+life-with-q
+q-uprising
+r-dominance
+small-village
+```
+
 
 ### Why All This Fuss?
 
