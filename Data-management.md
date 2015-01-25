@@ -81,19 +81,19 @@ Researcher can then use this item handle to:
 - identify *files* including the full item wording (`labor-no-commodity.tex`)
 - identify *translations* of an item over various languages (`/english/labor-no-commodity.tex`)
 - identify different *versions* of an item (crudely as `labor-no-commodity-1.tex`, preferably by a version control program as suggested below).
-- identify items quickly during *factor interpretations* or in *visualizations*, as in the following example:  
-  > Item `labor-no-commodity` is a distinguishing statement for factor 1.
-- link item *feedback* from participants (or other people) to an item, as in the following example `*.csv* file:  
-  ```
-  handle,feedback
-  labor-no-commodity,"I don't know what a commodity is."
-  ```
-- identify items to be sampled from a concourse into a Q set as in the following example `sample.csv*` file:  
-  ```
-  labor-no-commodity,
-  growth-trumps-equality,
-  ...
-  ```
+- identify items quickly during *factor interpretations* or in *visualizations*, as in the following example:
+    > Item `labor-no-commodity` is a distinguishing statement for factor 1.
+- link item *feedback* from participants (or other people) to an item, as in the following example `*.csv* file:
+    ```
+    handle,feedback
+    labor-no-commodity,"I don't know what a commodity is."
+    ```
+- identify items to be sampled from a concourse into a Q set as in the following example `sample.csv*` file:
+    ```
+    labor-no-commodity,
+    growth-trumps-equality,
+    ...
+    ```
 
 
 ### Item IDs
@@ -113,12 +113,12 @@ The import functions `import.q.sorts`, `import.q.feedback` and the printing func
   In this case, researcher should specify their manual IDs using the `manual.lookup` options in the above functions (see R documentation for details).
   Such manual IDs can either be "hard-coded" in R, or they can be conveniently read in from a `*.csv` file using the `read.csv` function of base R.
   Such an example `ids.csv` file may look like this:
-  ```
-  handle,id
-  labor-no-commodity,sta001
-  growth-trumps-equality,sta002
-  ...
-  ```
+    ```
+    handle,id
+    labor-no-commodity,sta001
+    growth-trumps-equality,sta002
+    ...
+    ```
 2. Alternatively, researchers can use the above import and print functions to create an automatic **hash** from the full item wording.
   A hash is a cryptographic way to transform much longer pieces of information into short summaries.
   The same full item wording will always produce the same hash (using the same algorithm), but you cannot reconstruct the full item wording from *only* the hash, if you don't know the set of possible statements from which the hash was created.
