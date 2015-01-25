@@ -9,7 +9,7 @@ However, as Q methodology grows and consolidates, more researchers may confront 
 
 The below suggestions proceed from simpler, basic to more advanced data management suggestions.
 
-**[TL;DR](https://en.wikipedia.org/wiki/Wikipedia:Too_long;_didn't_read)**: If you'd rather not read a lengthy piece, but look at an example and get started right away, check out [Max Held](http://www.maxheld.de)'s Q study [`keyneson`](https://github.com/maxheld83/keyneson), for which these practices were developed.
+> **[TL;DR](https://en.wikipedia.org/wiki/Wikipedia:Too_long;_didn't_read)**: If you'd rather not read a lengthy piece, but look at an example and get started right away, check out [Max Held](http://www.maxheld.de)'s Q study [`keyneson`](https://github.com/maxheld83/keyneson), for which these practices were developed.
 
 
 ## What Makes For Best Practices (in Q Research)?
@@ -50,6 +50,7 @@ Items in a Q set or concourse may need to be referred to in different ways, depe
 Items themselves may take many forms, including longer or shorter written language, but also other stimulus material such as pictures. 
 Conventionally, let us refer to this as the **full item stimulus** or **full item wording**, depending on the stimulus.
 An example (from [keyneson](https://github.com/maxheld83/keyneson)) would be:
+
 > Labor is not a commodity.
 
 Full item wordings may best be saved as *individual* text files in one directory.
@@ -82,13 +83,18 @@ Researcher can then use this item handle to:
 - identify *translations* of an item over various languages (`/english/labor-no-commodity.tex`)
 - identify different *versions* of an item (crudely as `labor-no-commodity-1.tex`, preferably by a version control program as suggested below).
 - identify items quickly during *factor interpretations* or in *visualizations*, as in the following example:
-    > Item `labor-no-commodity` is a distinguishing statement for factor 1.
-- link item *feedback* from participants (or other people) to an item, as in the following example `*.csv* file:
+
+  > Item `labor-no-commodity` is a distinguishing statement for factor 1.
+
+- link item *feedback* from participants (or other people) to an item, as in the following example `*.csv` file:
+   
     ```
     handle,feedback
     labor-no-commodity,"I don't know what a commodity is."
     ```
-- identify items to be sampled from a concourse into a Q set as in the following example `sample.csv*` file:
+
+- identify items to be sampled from a concourse into a Q set as in the following example `sample.csv` file:
+
     ```
     labor-no-commodity,
     growth-trumps-equality,
@@ -113,28 +119,34 @@ The import functions `import.q.sorts`, `import.q.feedback` and the printing func
   In this case, researcher should specify their manual IDs using the `manual.lookup` options in the above functions (see R documentation for details).
   Such manual IDs can either be "hard-coded" in R, or they can be conveniently read in from a `*.csv` file using the `read.csv` function of base R.
   Such an example `ids.csv` file may look like this:
+   
     ```
     handle,id
     labor-no-commodity,sta001
     growth-trumps-equality,sta002
     ...
     ```
+    
 2. Alternatively, researchers can use the above import and print functions to create an automatic **hash** from the full item wording.
   A hash is a cryptographic way to transform much longer pieces of information into short summaries.
   The same full item wording will always produce the same hash (using the same algorithm), but you cannot reconstruct the full item wording from *only* the hash, if you don't know the set of possible statements from which the hash was created.
-  The hash value will be some arbitrary string such as `3ed68fde`.
+  The hash value will be some arbitrary string such as `3ed68fde`.  
   Hashing is default behavior for the above functions and is recommended for several reasons:
   1. Manual ID tables are a frequent source of errors
   2. Computers can do this kind of identifying job better than humans
   3. A hash value will *automatically* change if *something* in the full item wording changes, allowing for a highly reliable way to relate recorded Q sorts back to the items used during administration.
     For example, if, at the last minute before Q sort administration
+
     ```
     Labor is not a commodity.
     ```
+    
     is changed to
+
     ```
     Labor is something that can be bought and sold like everything else on the market.
     ```
+    
     the hash value created by `make.cards` and expected by input functions will *automatically* change, thus negating the possibility of confusing one item version for another.
     Using hash values (and proper versioning), researchers will always know exactly what variant of an item people saw and sorted.
 
@@ -150,7 +162,7 @@ You can easily break out individual cards, with their **ID** on the back, and th
 
 > Hashed identification has not been widely tested in Q studies and should be used with great care and only for extra convenience.
 > When using hash identification, researchers should be careful to record the precise item wordings at the time of hashing for the printed Q cards, preferably with a version control system.
-> Researchers should also record the complete Q sorts of participants in an *unhashed* form, such as a picture of the completed sort in full wordings, in case problems with the hashing arise.
+> Researchers should also record the complete Q sorts of participants in an *unhashed* form, such as a picture of the completed sort in full wordings, in case problems with the hashing arise.  
 > This function currently only works for Avery Zweckform C32010 templates, designed in `/cardtemplates/AveryZweckformC32010.Rnw`.
 > If you would like support for other templates, check out / chip in [here](https://github.com/aiorazabala/qmethod/issues/34).
 
