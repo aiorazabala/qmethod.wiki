@@ -169,14 +169,163 @@ You can easily break out individual cards, with their **ID** on the back, and th
 
 ## Directory Structure
 
+### One Language, One Condition
 
-### Keep Them *Raw*
+The simplest directory structure, starting from the root of some Q study, should look like this:
+
+```
+├── feedback
+│   └── JohnDoe.csv  # these include possible feedback with one line per item
+├── qsorts
+│   ├── JaneDoe.csv  # these include the full sorts, recorded in raw form
+│   └── JohnDoe.csv
+└── sample
+    ├── concourse
+    │   ├── life-with-q.tex  # these include the full item wordings
+    │   ├── q-uprising.tex
+    │   ├── r-dominance.tex
+    │   ├── small-village.tex
+    │   └── video.tex
+    │   └── ids.csv  # this includes the IDs, if hard entered 
+    └── sampling-structure.csv  # this includes a list of items to be sampled into the q-set
+```
 
 
-### Keep Them *Separate*
+### Multilingual, Multi-Condition
+
+The import and print functions in `qmethod` also support *multilingual*, and *multi-condition* Q studies.
+In this case, the arguments `conditions` and `languages` should be speciefied when calling the functions.
+The functions will then expect these conditions and languages in the directory structure.
+
+With all bells and whistles, taken from the `importexample` data shipped with `qmethod`, a directory should look like this
+
+```
+├── feedback
+│   ├── after  # same conditions as specified in function call
+│   │   └── JohnDoe.csv
+│   └── before
+├── qsorts
+│   ├── after  # same conditions as specified in function call
+│   │   ├── JaneDoe.csv
+│   │   └── JohnDoe.csv
+│   └── before
+│       ├── JaneDoe.csv
+│       └── JohnDoe.csv
+└── sample
+    ├── concourse
+    │   ├── english  # same languages as specified in function call
+    │   │   ├── life-with-q.tex
+    │   │   ├── q-uprising.tex
+    │   │   ├── r-dominance.tex
+    │   │   ├── small-village.tex
+    │   │   └── video.tex
+    │   ├── german
+    │   │   ├── life-with-q.tex
+    │   │   ├── q-uprising.tex
+    │   │   ├── r-dominance.tex
+    │   │   ├── small-village.tex
+    │   │   └── video.tex
+    │   └── ids.csv
+    └── sampling-structure.csv
+```
 
 
-### Keep Them *Version Controlled* (Independently)
+### File Types
 
 
-## Opening Up
+### Why All This Fuss?
+
+Maintaining such a directory structure and the below file types has a number of advantages, and enables good research practice.
+
+- Keep Them **Raw**.
+  To make research *reproduceable*, researchers should save data in the *rawest* form possible, doing all data transformation, cleaning and verficiation programmatically, and in a well-documented way *on top* of raw data.
+  This way, other researchers can check for errors in data preparation, and start from the same raw data.
+  For Q methodologists, *raw* data may imply:
+  - entering Q sorts in the raw form, as prepared by participants, including, if possible, pictures of completed sorts.
+  - entering Q sets and concourse items as raw text files, with all combination, sampling and printing done programmatically.
+- Keep Them **Nested** (but separate).
+  To enable *systematic*, and *cumulative* research, Q methodologists may want to store *concourse*, *Q set* (or *Q sample*) and the actual study with *Q sorts* in separate, nested directories.
+  Notice that any *given* Q study or Q sort is always defined by a particular Q set (or Q sample), which in turn, is defined by a particular concourse.
+  However, the inverse *does not hold*: several different Q studies may use *the same* concourse or Q set.
+- Keep Them Under **Version Control**.
+  Version control is highly recommended for any Q study, where concourse items and sample change frequently, but such changes need to be well-documented.
+  It is particularly important to have a very precise snapshot of concourse at the time of sampling, and the Q set at the time of Q sort administration.
+  The [Git](http://git-scm.com) is a free and open source distributed version control used by many researchers and developers world wide, and well-suited to Q studies.
+- Keep Them in **Nested Submodules**.
+  Version control and nested directories become very powerful, when combined, using `git submodule`.
+  [Git submodules](http://git-scm.com/docs/git-submodule) are essentially Git projects *inside* other git projects, where a superproject always includes a pointer to a particular version of a subproject.
+  Git submodules can initially appear unintuitive and lead to unexpected results, but if used appropriately, suit a *cumulative* Q research project very well.
+  If the `root` (= the Q study, including Q sorts), `sample` (= the Q set), and the `concourse` folder in the above are all independently versioned as nested submodules, any given Q study is defined by a precise pointer to some version of a Q set, which in turn is defined by a precise pointer to some version of a concourse.
+  At the same time, *other* researchers can use arbitrary different combinations of `sample` and `concourse` for their research projects, while maintaining a systematic relationship between different efforts.
+- Keep Them **Well Documented**.
+  Any given Q study, Q set and concourse should be accompanied by detailed documentation, including, for example:
+  - Q study: the condition of instruction, date and time of administration, information about the P set (or participants) etc.
+  - Q set (or sample): the logic for a structured sample, or the algorithm for an unstructured sample, some theoretical background, etc.
+  - Concourse: the gathering method, sources, etc.
+  Popular Git hoster [GitHub](http://www.github.com) offers *Wikis* that can be attached to each repository as a convenient way to store this kind of meta-information.
+  Wikis, themselves can also be added as submodules, relating any given meta information (say, some version of a sampling structure) to a specific version of a repository (say, a Q set).
+- Make them **Open**.
+  If you have all of your data in raw form, version controlled and well documented, current collaborative technologies such as [GitHub](http://www.github.com) offer great ways for collaboration:
+  - Other researchers can *fork* your Q set or concourse to develop their own, related versions.
+  - Other researchers can suggest edits or additions to your Q set or concourse in *pull requests*.
+  - Other researchers or the wider public can comment in *issues* on existing items and samples, or suggest new ones.
+  In the *permissionless* spirit of Open Source software development, these conventions allow everyone to contribute or comment – but they do not force the original author to accept any of the changes.
+
+
+### With Everything, Please
+
+If you're curious, what a Q study with all of these suggestions looks like, check out [Max Held](http://www.maxheld)'s [`keyneson`](https://github.com/maxheld83/keyneson) repository.
+
+A selection of that directory structure looks like this:
+
+```
+├── README.md
+├── feedback
+│   ├── after
+│   │   ├── Frank.csv
+│   │   ├── Ingrid.csv
+│   │   ├── ...
+│   │   └── Wolfgang.csv
+│   └── before
+│       ├── Claus.csv
+│       ├── Frank.csv
+│       ├── ...
+│       └── Susanne.csv
+├── keyneson-sample  # this is a git submodule
+│   ├── README.md
+│   ├── keyneson-concourse   # this is a git submodule
+│   │   ├── README.md
+│   │   ├── english
+│   │   │   ├── ability-2-pay.tex
+│   │   │   ├── all-people-own-earth.tex
+│   │   │   ├── ...
+│   │   │   └── yield-2-capital-norm.tex
+│   │   ├── german
+│   │   │   ├── ability-2-pay.tex
+│   │   │   ├── all-people-own-earth.tex
+│   │   │   ├── ...
+│   │   │   └── yield-2-capital-norm.tex
+│   │   ├── ids.csv
+│   │   └── keyneson-concourse.wiki  # this is a git submodule
+│   │       └── Home.md
+│   ├── keyneson-sample.wiki   # this is a git submodule
+│   │   ├── Home.md
+│   │   └── sampling-structure.md
+│   └── sampling-structure.csv
+├── keyneson.wiki  # this is a git submodule
+│   ├── Home.md
+│   ├── Q-Sort-Form.pdf
+│   └── condition-of-instruction-de.md
+└── qsorts
+    ├── after
+    │   ├── Christian.csv
+    │   ├── Frank.csv
+    │   ├── ...
+    │   └── Wolfgang.csv
+    └── before
+        ├── Christian.csv
+        ├── Claus.csv
+        ├── ...
+        └── Wolfgang.csv
+```
+
