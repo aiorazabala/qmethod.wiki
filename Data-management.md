@@ -2,10 +2,10 @@ A Q study can quickly involve quite a lot of different kinds of interrelated  da
 This page suggests some **best practices** for *reproducible*, *cumulative* and *systematic* Q research, as developed during the first [keyneson](https://github.com/maxheld83/keyneson) study.
 
 These best practices can be best implemented using the import functions `import.q.concourse`, `build.q.set`, `import.q.sorts`, `import.q.feedback` and the print function `make.cards`, allowing for a **one-stop-shop** development, iteration and administration of a Q study.
-However, nothing in the R Package `qmethod` *requires* that you follow these best practices; functions are generic and applicable to a wide number of uses cases.
+However, nothing in the R Package `qmethod` *requires* that you follow these best practices; functions are generic and applicable to a wide number of use cases.
 
 Not all of these practices and facilities will be immediately appropriate for all studies, especially small and ad-hoc studies.
-However, as Q methodology grows and consolidates, more researchers may confront similar challenges to which these best practices preliminary solutions.
+However, as Q methodology grows and consolidates, more researchers may confront similar challenges to which these best practices provide preliminary solutions.
 
 The below suggestions proceed from simpler, basic to more advanced data management suggestions.
 
@@ -16,28 +16,28 @@ The below suggestions proceed from simpler, basic to more advanced data manageme
 
 In spite of the great diversity of approaches to Q methodology, some criteria of good research practice may be universally acceptable, including:
 
-1. **Reproduceability**
+1. **Reproducibility**.
   Some other researcher should be able to precisely track and [reproduce](https://en.wikipedia.org/wiki/Reproducibility) all steps taken during a research project, especially when it involves empirical analysis.
-  Aside from a deeper commitment to open science, this can also help everyone avoid small, but consequential mistakes.
-  In Q methodology, reproduceability may imply that:
-  - the gathering, sourcing and editing of the *concourse* of items be well documented,
-  - the sampling of a *Q set* from a concourse be documented and justified,
-  - the *condition of instruction* be documented
-  - the data entry, verification and cleaning of *Q sorts* be (programmatically) documented.
-  While the concept of [external validity](https://en.wikipedia.org/wiki/External_validity) does not easily apply to a Q study of *subjectivity*, reproduceable Q research may also involve a replication of a given Q study, with other people, or at another time.
-2. **Cumulativeness**
+  Aside from a deeper commitment to open science, this can also help everyone avoid small, but consequential mistakes.  
+  In Q methodology, reproducibility may imply:
+  - that the gathering, sourcing and editing of the *concourse* of items be well documented,
+  - that the sampling of a *Q set* from a concourse be documented and justified,
+  - that the *condition of instruction* be documented or
+  - that the data entry, verification and cleaning of *Q sorts* be (programmatically) documented.
+  While the concept of [external validity](https://en.wikipedia.org/wiki/External_validity) does not easily apply to a Q study of *subjectivity*, reproducible Q research may also involve a replication of a given Q study, with other people, or at another time.
+2. **Cumulativeness**.
   Q studies, as other research, should build on, or be informed by previous work in a systematic way.
-  A concourse theory of communication (Stephenson 1978), on which Q methodology is premised, especially, may suggest that any scientific attempt to tap in this multitude of subjective statements should build on past attempts at doing so, and be open to future revisions.
-  In Q methodology, cumulative research may imply that:
-  - other researchers, or the wider public get to suggest edits or additions to a *concourse* of statements,
-  - other researchers sample new *Q sets* from an existing concourse, shared and co-developed between several researchers and the public,
-  - same Q sets are used in different *Q studies*, using a different participant *p set*, or *condition of instruction*,
-  - Q researchers conduct *meta analyses*, comparing factors extracted from different or same Q sets, but with different people, at different times, and so on.
-3. **Systematicity**
-  For Q methodology, systematicity may imply that:
-  - a *method for sampling* concourse items into a Q set, be it structured or unstructured, is documented in a way so that they may be applied to another concourse, or another study,
-  - suggestions for edits or additions to concourse or Q set are (publicly) documented, including justifications for rejected edits,
-  - the full set of items in the Q set, the concourse and its sources (if applicable), are easily navigable by other researchers, even if this material cannot all be published in established outlets.
+  A concourse theory of communication (Stephenson 1978), on which Q methodology is premised, especially, may suggest that any scientific attempt to tap in this multitude of subjective statements should build on past attempts at doing so, and be open to future revisions.  
+  In Q methodology, cumulative research may imply:
+  - that other researchers, or the wider public get to suggest edits or additions to a *concourse* of statements,
+  - that other researchers sample new *Q sets* from an existing concourse, shared and co-developed between several researchers and the public,
+  - that the same Q sets are used in different *Q studies*, using a different participant *p set*, or *condition of instruction* or,
+  - that Q researchers conduct *meta analyses*, comparing factors extracted from different or same Q sets, but with different people, at different times, and so on.
+3. **Systematicity**.
+  For Q methodology, systematicity may imply:
+  - that a *method for sampling* concourse items into a Q set (structured or unstructured) is documented in a way so that they may be applied to another concourse, or another study,
+  - that suggestions for edits or additions to concourse or Q set are (publicly) documented, including justifications for rejected edits or,
+  - that the full set of items in the Q set, the concourse and its sources (if applicable), are easily navigable by other researchers, even if this material cannot all be published in established outlets.
 
 
 ## Naming Items
@@ -54,7 +54,7 @@ An example (from [keyneson](https://github.com/maxheld83/keyneson)) would be:
 > Labor is not a commodity.
 
 Full item wordings may best be saved as *individual* text files in one directory.
-It is recommended to use flat text files and *not* binary/proprietary word processor files (such as `*.doc`), because the former are more smaller, more robust, future-proof and easily transferable.
+It is recommended to use flat text files and *not* binary/proprietary word processor files (such as ~~`*.doc`~~), because the former are smaller, more robust, future-proof and easily transferable.
 A full item wording file may simply look like this:
 
 ```
@@ -111,7 +111,7 @@ Instead, researchers will usually enter some short identifier to record a partic
 In some settings, it may also *not* be advisable to have participants see the above *item handles*, because these *meaningful* snippets may be understood as additional stimulus by participants, and affect their sorts in unintended ways.
 (This may be a similar effect to using Q cards made from different material, or in different colors for different items).
 
-For that reason, a nonintelligble identifier, or **ID** may be advisable to refer to items for Q sort administration.
+For that reason, a unintelligible identifier, or **ID** may be advisable to refer to items for Q sort administration.
 
 The import functions `import.q.sorts`, `import.q.feedback` and the printing function `make.cards` included in the R package `qmethod` allow for two ways of doing this:
 
@@ -194,10 +194,10 @@ The simplest directory structure, starting from the root of some Q study, should
 ### Multilingual, Multi-Condition
 
 The import and print functions in `qmethod` also support *multilingual*, and *multi-condition* Q studies.
-In this case, the arguments `conditions` and `languages` should be speciefied when calling the functions.
+In this case, the arguments `conditions` and `languages` should be specified when calling the functions.
 The functions will then expect these conditions and languages in the directory structure.
 
-With all bells and whistles, taken from the `importexample` data shipped with `qmethod`, a directory should look like this
+With all bells and whistles, taken from the `importexample` data shipped with `qmethod`, a directory should look like this:
 
 ```
 ├── feedback
@@ -241,7 +241,7 @@ This is where you store **item feedback** received from participants.
 
 The idea of these files is that such item feedback may be instructive in later factor interpretations, during which it can be called programmatically.
 
-- Files named after the participant who provided the feedback (or a pseudonom), such as `JohnDoe.csv`
+- Files named after the participant who provided the feedback (or a pseudonym), such as `JohnDoe.csv`
 - Files are `*.csv`, or comma-separated values files, that can be produced in most spreadsheet editors.
 - As per `import.q.feedback` they include columns for the *ID*, *feedback*, and whether said feedback was just a *correction* (such as a typo), which may not be of greater interest to the researcher in later analysis.
 - The first row includes headers.
@@ -260,7 +260,7 @@ i02,"There is a typo here!",TRUE
 
 This is where you record raw Q sorts, as prepared by participants.
 
-- Files named after the participant who provided the Q sort (or a pseudonom), such as `JohnDoe.csv`
+- Files named after the participant who provided the Q sort (or a pseudonym), such as `JohnDoe.csv`
 - Files are `*.csv`, or comma-separated values files, that can be produced in most spreadsheet editors.
 - As per `import.q.sorts` they start with the actual q sorts in the first line (no header).
 - Columns are rank orders from the Q sort (say, `-4` to `+4`), rows are (as in Q sorts) meaningless, and cells include items by their *ID*s.
@@ -292,7 +292,7 @@ And life is not easy for the R-legionaries who bother to read the works of Steph
 
 #### Additional Files
 
-If manual IDs are used (not recommended), that file may also be saved as a `*.csv*` to enable others to reproduce it.
+If manual IDs are used (not recommended), that file may also be saved as a `*.csv` to enable others to reproduce it.
 Conventions are not important, so as long as the file is correctly read in and modified as expected for input in `import.q.sorts` or `make.cards`.
 
 An ID file may look like this:
@@ -324,10 +324,10 @@ small-village
 
 ### Why All This Fuss?
 
-Maintaining such a directory structure and the below file types has a number of advantages, and enables good research practice.
+Maintaining such a directory structure and the below file types has a number of advantages and enables good research practice.
 
 - Keep Them **Raw**.
-  To make research *reproduceable*, researchers should save data in the *rawest* form possible, doing all data transformation, cleaning and verficiation programmatically, and in a well-documented way *on top* of raw data.
+  To make research *reproducible*, researchers should save data in the *rawest* form possible, doing all data transformation, cleaning and verification programmatically, and in a well-documented way *on top* of raw data.
   This way, other researchers can check for errors in data preparation, and start from the same raw data.
   For Q methodologists, *raw* data may imply:
   - entering Q sorts in the raw form, as prepared by participants, including, if possible, pictures of completed sorts.
@@ -338,14 +338,14 @@ Maintaining such a directory structure and the below file types has a number of 
   However, the inverse *does not hold*: several different Q studies may use *the same* concourse or Q set.
 - Keep Them Under **Version Control**.
   Version control is highly recommended for any Q study, where concourse items and sample change frequently, but such changes need to be well-documented.
-  It is particularly important to have a very precise snapshot of concourse at the time of sampling, and the Q set at the time of Q sort administration.
-  The [Git](http://git-scm.com) is a free and open source distributed version control used by many researchers and developers world wide, and well-suited to Q studies.
+  It is particularly important to have a precise snapshot of the concourse at the time of sampling, and the Q set at the time of Q sort administration.
+  The [Git](http://git-scm.com) is a free and open source distributed version control used by many researchers around the globe and is well-suited for Q studies.
 - Keep Them in **Nested Submodules**.
-  Version control and nested directories become very powerful, when combined, using `git submodule`.
+  Version control and nested directories become very powerful, when combined using `git submodule`.
   [Git submodules](http://git-scm.com/docs/git-submodule) are essentially Git projects *inside* other git projects, where a superproject always includes a pointer to a particular version of a subproject.
   Git submodules can initially appear unintuitive and lead to unexpected results, but if used appropriately, suit a *cumulative* Q research project very well.
   If the `root` (= the Q study, including Q sorts), `sample` (= the Q set), and the `concourse` folder in the above are all independently versioned as nested submodules, any given Q study is defined by a precise pointer to some version of a Q set, which in turn is defined by a precise pointer to some version of a concourse.
-  At the same time, *other* researchers can use arbitrary different combinations of `sample` and `concourse` for their research projects, while maintaining a systematic relationship between different efforts.
+  At the same time, *other* researchers can use arbitrarily different combinations of `sample` and `concourse` for their research projects, while maintaining a systematic relationship between different efforts.
 - Keep Them **Well Documented**.
   Any given Q study, Q set and concourse should be accompanied by detailed documentation, including, for example:
   - Q study: the condition of instruction, date and time of administration, information about the P set (or participants) etc.
@@ -358,7 +358,7 @@ Maintaining such a directory structure and the below file types has a number of 
   - Other researchers can *fork* your Q set or concourse to develop their own, related versions.
   - Other researchers can suggest edits or additions to your Q set or concourse in *pull requests*.
   - Other researchers or the wider public can comment in *issues* on existing items and samples, or suggest new ones.
-  In the *permissionless* spirit of Open Source software development, these conventions allow everyone to contribute or comment – but they do not force the original author to accept any of the changes.
+  In the *permissionless* spirit of Open Source software development, these conventions allow everyone to contribute or comment --– but they do not force the original author to accept any of the changes.
 
 
 ### With Everything, Please
