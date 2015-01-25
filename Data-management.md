@@ -1,24 +1,170 @@
 A Q study can quickly involve quite a lot of different kinds of interrelated  data, including a *concourse*, a *Q set* (or sample), a *condition of instruction* as well as the actual *Q sorts*.
-This page suggests some **best practices** for *systematic*, *reproducible*, and *cumulative* Q research, as developed during the first [keyneson](https://github.com/maxheld83/keyneson) study.
+This page suggests some **best practices** for *reproducible*, *cumulative* and *systematic* Q research, as developed during the first [keyneson](https://github.com/maxheld83/keyneson) study.
 
 These best practices can be best implemented using the import functions `import.q.concourse`, `build.q.set`, `import.q.sorts`, `import.q.feedback` and the print function `make.cards`, allowing for a **one-stop-shop** development, iteration and administration of a Q study.
+However, nothing in the R Package `qmethod` *requires* that you follow these best practices; functions are generic and applicable to a wide number of uses cases.
 
 Not all of these practices and facilities will be immediately appropriate for all studies, especially small and ad-hoc studies.
-However, if Q methodology is to grow and attract more mainstream attention, researchers will increasingly confront similar challenges to which these best practices provide preliminary solutions.
+However, as Q methodology grows and consolidates, more researchers may confront similar challenges to which these best practices preliminary solutions.
 
 The below suggestions proceed from simpler, basic to more advanced data management suggestions.
+
+**[TL;DR](https://en.wikipedia.org/wiki/Wikipedia:Too_long;_didn't_read)**: If you'd rather not read a lengthy piece, but look at an example and get started right away, check out [Max Held](http://www.maxheld.de)'s Q study [`keyneson`](https://github.com/maxheld83/keyneson), for which these practices were developed.
 
 
 ## What Makes For Best Practices (in Q Research)?
 
+In spite of the great diversity of approaches to Q methodology, some criteria of good research practice may be universally acceptable, including:
+
+1. **Reproduceability**
+  Some other researcher should be able to precisely track and [reproduce](https://en.wikipedia.org/wiki/Reproducibility) all steps taken during a research project, especially when it involves empirical analysis.
+  Aside from a deeper commitment to open science, this can also help everyone avoid small, but consequential mistakes.
+  In Q methodology, reproduceability may imply that:
+  - the gathering, sourcing and editing of the *concourse* of items be well documented,
+  - the sampling of a *Q set* from a concourse be documented and justified,
+  - the *condition of instruction* be documented
+  - the data entry, verification and cleaning of *Q sorts* be (programmatically) documented.
+  While the concept of [external validity](https://en.wikipedia.org/wiki/External_validity) does not easily apply to a Q study of *subjectivity*, reproduceable Q research may also involve a replication of a given Q study, with other people, or at another time.
+2. **Cumulativeness**
+  Q studies, as other research, should build on, or be informed by previous work in a systematic way.
+  A concourse theory of communication (Stephenson 1978), on which Q methodology is premised, especially, may suggest that any scientific attempt to tap in this multitude of subjective statements should build on past attempts at doing so, and be open to future revisions.
+  In Q methodology, cumulative research may imply that:
+  - other researchers, or the wider public get to suggest edits or additions to a *concourse* of statements,
+  - other researchers sample new *Q sets* from an existing concourse, shared and co-developed between several researchers and the public,
+  - same Q sets are used in different *Q studies*, using a different participant *p set*, or *condition of instruction*,
+  - Q researchers conduct *meta analyses*, comparing factors extracted from different or same Q sets, but with different people, at different times, and so on.
+3. **Systematicity**
+  For Q methodology, systematicity may imply that:
+  - a *method for sampling* concourse items into a Q set, be it structured or unstructured, is documented in a way so that they may be applied to another concourse, or another study,
+  - suggestions for edits or additions to concourse or Q set are (publicly) documented, including justifications for rejected edits,
+  - the full set of items in the Q set, the concourse and its sources (if applicable), are easily navigable by other researchers, even if this material cannot all be published in established outlets.
+
 
 ## Naming Items
 
-
-## Keep Them Separate
-
-
-## Version Them Independently
+Items in a Q set or concourse may need to be referred to in different ways, depending on the study.
 
 
-## Opening Up.
+### Full Item Wording or Stimulus
+
+Items themselves may take many forms, including longer or shorter written language, but also other stimulus material such as pictures. 
+Conventionally, let us refer to this as the **full item stimulus** or **full item wording**, depending on the stimulus.
+An example (from [keyneson](https://github.com/maxheld83/keyneson)) would be:
+> Labor is not a commodity.
+
+Full item wordings may best be saved as *individual* text files in one directory.
+It is recommended to use flat text files and *not* binary/proprietary word processor files (such as `*.doc`), because the former are more smaller, more robust, future-proof and easily transferable.
+A full item wording file may simply look like this:
+
+```
+Labor is not a commodity.
+```
+
+The import function `import.q.concourse` included with the R package `qmethod` expects `*.tex` as a file extension (which stands for the [LaTeX typesetting language](http://www.latex-project.org), but LaTeX markup is strictly optional.
+If you wish to use LaTeX formatting, you can just add markup as in a normal LaTeX file, with no preamble or other declarations needed.
+For example,
+
+```
+Labor is \emph{not} a commodity.
+```
+
+would yield
+
+> Labor is *not* a commodity.
+
+
+### Item Handles
+
+Depending on the length of these items, and the desired output format, researchers may find it cumbersome to always refer to items by their full item wording.
+Instead, items can be conveniently assigned an **item handle**, which should be *short* and *meaningful* to the researcher (say, `labor-no-commodity`, for the above example).
+Researcher can then use this item handle to:
+- identify *files* including the full item wording (`labor-no-commodity.tex`)
+- identify *translations* of an item over various languages (`/english/labor-no-commodity.tex`)
+- identify different *versions* of an item (crudely as `labor-no-commodity-1.tex`, preferably by a version control program as suggested below).
+- identify items quickly during *factor interpretations* or in *visualizations*, as in the following example:  
+  > Item `labor-no-commodity` is a distinguishing statement for factor 1.
+- link item *feedback* from participants (or other people) to an item, as in the following example `*.csv* file:  
+  ```
+  handle,feedback
+  labor-no-commodity,"I don't know what a commodity is."
+  ```
+- identify items to be sampled from a concourse into a Q set as in the following example `sample.csv*` file:  
+  ```
+  labor-no-commodity,
+  growth-trumps-equality,
+  ...
+  ```
+
+
+### Item IDs
+
+Another need to refer to items in some shorthand way arises during the administration of a Q study.
+To record participant Q sorts, it would often be too cumbersome to refer to items by their full wording.
+Instead, researchers will usually enter some short identifier to record a participants Q sort.
+
+In some settings, it may also *not* be advisable to have participants see the above *item handles*, because these *meaningful* snippets may be understood as additional stimulus by participants, and affect their sorts in unintended ways.
+(This may be a similar effect to using Q cards made from different material, or in different colors for different items).
+
+For that reason, a nonintelligble identifier, or **ID** may be advisable to refer to items for Q sort administration.
+
+The import functions `import.q.sorts`, `import.q.feedback` and the printing function `make.cards` included in the R package `qmethod` allow for two ways of doing this:
+
+1. Researchers can **manually** enter arbitrary strings to identify items, such as the customary `sta001`.
+  In this case, researcher should specify their manual IDs using the `manual.lookup` options in the above functions (see R documentation for details).
+  Such manual IDs can either be "hard-coded" in R, or they can be conveniently read in from a `*.csv` file using the `read.csv` function of base R.
+  Such an example `ids.csv` file may look like this:
+  ```
+  handle,id
+  labor-no-commodity,sta001
+  growth-trumps-equality,sta002
+  ...
+  ```
+2. Alternatively, researchers can use the above import and print functions to create an automatic **hash** from the full item wording.
+  A hash is a cryptographic way to transform much longer pieces of information into short summaries.
+  The same full item wording will always produce the same hash (using the same algorithm), but you cannot reconstruct the full item wording from *only* the hash, if you don't know the set of possible statements from which the hash was created.
+  The hash value will be some arbitrary string such as `3ed68fde`.
+  Hashing is default behavior for the above functions and is recommended for several reasons:
+  1. Manual ID tables are a frequent source of errors
+  2. Computers can do this kind of identifying job better than humans
+  3. A hash value will *automatically* change if *something* in the full item wording changes, allowing for a highly reliable way to relate recorded Q sorts back to the items used during administration.
+    For example, if, at the last minute before Q sort administration
+    ```
+    Labor is not a commodity.
+    ```
+    is changed to
+    ```
+    Labor is something that can be bought and sold like everything else on the market.
+    ```
+    the hash value created by `make.cards` and expected by input functions will *automatically* change, thus negating the possibility of confusing one item version for another.
+    Using hash values (and proper versioning), researchers will always know exactly what variant of an item people saw and sorted.
+
+This is how items created by `make.cards` using an **ID** look like (in this case, a *manual* ID):
+
+![q card printout](https://cloud.githubusercontent.com/assets/5372770/5266097/df2469c2-7a47-11e4-8838-69c702f40241.jpg)
+
+You can easily break out individual cards, with their **ID** on the back, and the full item wording on the front:
+
+![q card breakout](https://cloud.githubusercontent.com/assets/5372770/5266096/df23f618-7a47-11e4-8f41-19c586e56849.jpg)
+
+**Notice** (from the `qmethod` manual):
+
+> Hashed identification has not been widely tested in Q studies and should be used with great care and only for extra convenience.
+> When using hash identification, researchers should be careful to record the precise item wordings at the time of hashing for the printed Q cards, preferably with a version control system.
+> Researchers should also record the complete Q sorts of participants in an *unhashed* form, such as a picture of the completed sort in full wordings, in case problems with the hashing arise.
+> This function currently only works for Avery Zweckform C32010 templates, designed in `/cardtemplates/AveryZweckformC32010.Rnw`.
+> If you would like support for other templates, check out / chip in [here](https://github.com/aiorazabala/qmethod/issues/34).
+
+
+## Directory Structure
+
+
+### Keep Them *Raw*
+
+
+### Keep Them *Separate*
+
+
+### Keep Them *Version Controlled* (Independently)
+
+
+## Opening Up
