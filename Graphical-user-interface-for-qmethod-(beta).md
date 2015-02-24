@@ -1,4 +1,4 @@
-For those users not familiar with R, there is a graphical user interface (GUI) that can be used either online (without any installation required) or offline.
+For those who are not familiar with R, there is a graphical user interface (GUI) that can be used either online (without any installation required) or offline.
 
 ![](http://az296.user.srcf.net/qmethod/gui.png)
 
