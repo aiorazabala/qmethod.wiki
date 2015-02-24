@@ -4,7 +4,7 @@ For those users not familiar with R, there is a graphical user interface (GUI) t
 ### Install the offline version
 Choose any of these two options to install the GUI on your computer:
 ***
-##### A. Copy and paste the following code in the R console
+#### A. Copy and paste the following code in the R console
 ```{r}
 source('http://people.ds.cam.ac.uk/az296/qmethod-gui/qmethod-gui-install.R')
 ```
@@ -22,7 +22,7 @@ runApp("qmethod-gui") #Run the application
 ```
 
 ***
-##### B. Do the above steps manually
+#### B. Do the above steps manually
 1. Create a folder, e.g. ```qmethod-gui```
 2. Download the two files in the above folder:
 [http://people.ds.cam.ac.uk/az296/qmethod-gui/server.R](http://people.ds.cam.ac.uk/az296/qmethod-gui/server.R)
