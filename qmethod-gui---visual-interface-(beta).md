@@ -6,7 +6,7 @@ Choose any of these two options to install the GUI on your computer
 ***
 ##### A. Copy and paste the following code in the R console
 ```{r}
-source("http://people.ds.cam.ac.uk/az296/qmethod-gui/qmethod-gui-install.R")
+source('http://people.ds.cam.ac.uk/az296/qmethod-gui/qmethod-gui-install.R')
 ```
 The graphical interface will open in your web browser.
 
