@@ -1,4 +1,32 @@
-For those users not familiar with R, there is a visual application that can be used online (without any installation required) and offline.
+For those users not familiar with R, there is a graphical user interface (GUI) that can be used either online (without any installation required) or offline.
 
-* [Online version](https://azabala.shinyapps.io/qmethod-gui/)
-For the offline version:
+## [Online version](https://azabala.shinyapps.io/qmethod-gui/)
+## Offline version
+Choose any of these options to install the GUI on your computer
+
+#### A. Copy and paste the following code in the R console:
+```{r}
+source("http://people.ds.cam.ac.uk/az296/qmethod-gui/qmethod-gui-install.R")
+```
+A browser window will open with the visual interface.
+This code does the following: it creates a folder named ```qmethod-gui```, downloads the two files for the visual interface (```server.R``` and ```ui.R```), installs the two R packages required for the visual interface (```qmethod``` and [shiny](http://cran.r-project.org/web/packages/shiny/index.html)), loads the two packages, and finally runs the interface, which will open in your web browser.
+
+Once installed, to run it again follow these steps:
+* Open R
+* Copy and paste the following code:
+```{r}
+setwd("C://Mypath")   #Set the location of the folder 'qmethod-gui'
+library(shiny)        #Load the package
+runApp("qmethod-gui") #Run the application
+```
+
+#### B. Do the above steps manually
+1. Create a folder, e.g. ```qmethod-gui```
+2. Download the two files in the above folder:
+[http://people.ds.cam.ac.uk/az296/qmethod-gui/server.R](http://people.ds.cam.ac.uk/az296/qmethod-gui/server.R)
+[http://people.ds.cam.ac.uk/az296/qmethod-gui/ui.R](http://people.ds.cam.ac.uk/az296/qmethod-gui/ui.R)
+3. Load the required libraries and run the application
+```{r}
+library(shiny)        #Loads shiny, the package for visual interfaces
+runApp("qmethod-gui") #Within quotations, put the name of the folder where you downloaded the files 'ui.R' and 'server.R'
+```
