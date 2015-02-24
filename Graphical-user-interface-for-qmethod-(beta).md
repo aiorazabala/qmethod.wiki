@@ -1,7 +1,7 @@
 For those users not familiar with R, there is a graphical user interface (GUI) that can be used either online (without any installation required) or offline.
 
 ### [Go to online version](https://azabala.shinyapps.io/qmethod-gui/)
-### Instructions for offline version
+### Install the offline version
 Choose any of these two options to install the GUI on your computer
 ***
 ##### A. Copy and paste the following code in the R console
