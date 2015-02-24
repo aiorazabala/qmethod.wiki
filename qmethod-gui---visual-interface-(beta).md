@@ -13,17 +13,13 @@ This code does the following: it creates a folder named ```qmethod-gui```, downl
 
 Once installed, to run it again follow these steps:
 * Open R
-* Copy and paste the following code:
+* Copy and paste the code below. Replace ```'Mypath'``` with the location of the folder ```qmethod-gui``` on your computer, e.g. if the folder is ''C://My Documents/qmethod-gui/'' : ```{r}setwd("C://My Documents")```
 ```{r}
 setwd("C://Mypath")   #Set the location of the folder 'qmethod-gui'
 library(shiny)        #Load the package
 runApp("qmethod-gui") #Run the application
 ```
-Replace ```'Mypath'``` with the location of the folder ```qmethod-gui``` on your computer, 
-e.g. if the folder is C://My Documents/qmethod-gui/ :
-```{r}
-setwd("C://My Documents")
-```
+
 
 #### B. Do the above steps manually
 1. Create a folder, e.g. ```qmethod-gui```
