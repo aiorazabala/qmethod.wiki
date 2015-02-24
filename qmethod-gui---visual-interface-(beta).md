@@ -29,6 +29,9 @@ runApp("qmethod-gui") #Run the application
 [http://people.ds.cam.ac.uk/az296/qmethod-gui/ui.R](http://people.ds.cam.ac.uk/az296/qmethod-gui/ui.R)
 3. Load the required libraries and run the application
 ```{r}
-library(shiny)        #Loads shiny, the package for visual interfaces
-runApp("qmethod-gui") #Within quotations, put the name of the folder where you downloaded the files 'ui.R' and 'server.R'
+# Load shiny, the package for visual interfaces
+library(shiny)   
+# Within quotations, put the name of the folder 
+# where you downloaded the files 'ui.R' and 'server.R'     
+runApp("qmethod-gui") 
 ```
