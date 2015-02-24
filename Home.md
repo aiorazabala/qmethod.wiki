@@ -25,7 +25,7 @@ _(From the reference manual)_
 * An introduction to the package, usage, and validation: [Zabala, A., Accepted. _qmethod: a package to analyse human perspectives using Q methodology_. **The R Journal**](http://journal.r-project.org/archive/accepted/zabala.pdf)
 * A [cookbook of _qmethod_ in progress](https://github.com/aiorazabala/qmethod/wiki/Cookbook-for-qmethod-(draft))
 * Suggested best practices in [data management](data-management) for Q studies
-* For those not familiar with R, see a [simple (beta) visual interface here](https://azabala.shinyapps.io/qmethod-gui/)
+* For those not familiar with R, see a [simple (beta) visual interface online](https://azabala.shinyapps.io/qmethod-gui/), and instructions on how to install it for use offline
 
 ![](http://az296.user.srcf.net/qmethod/1boxplot_orig.png)
 
