@@ -24,7 +24,7 @@ runApp("qmethod-gui") #Run the application
 ***
 #### B. Do the above steps manually
 1. Create a folder, e.g. ```qmethod-gui```
-2. Download the two files in the above folder:
+2. Download these two files in the above folder:
 [http://people.ds.cam.ac.uk/az296/qmethod-gui/server.R](http://people.ds.cam.ac.uk/az296/qmethod-gui/server.R)
 [http://people.ds.cam.ac.uk/az296/qmethod-gui/ui.R](http://people.ds.cam.ac.uk/az296/qmethod-gui/ui.R)
 3. Load the required libraries and run the application
