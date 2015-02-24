@@ -2,7 +2,7 @@ For those users not familiar with R, there is a graphical user interface (GUI) t
 
 ![](http://az296.user.srcf.net/qmethod/gui.png)
 
-Please note that the GUI has limitations with respect to the full package (See 'Technical notes' in the GUI). Many of the additional functions and arguments are not available in the GUI.
+Please note that the GUI has limitations with respect to the full package (See 'Technical notes' in the GUI). Many of the additional functions and arguments for advanced Q analysis are not available in the GUI.
 ### [Go to online version](https://azabala.shinyapps.io/qmethod-gui/)
 ### Install the offline version
 Choose any of these two options to install the GUI on your computer:
