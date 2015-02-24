@@ -1,6 +1,6 @@
 For those users not familiar with R, there is a graphical user interface (GUI) that can be used either online (without any installation required) or offline.
 
-![](http://az296.user.srcf.net/qmethod-gui/gui.png)
+![](http://az296.user.srcf.net/qmethod/gui.png)
 
 ### [Go to online version](https://azabala.shinyapps.io/qmethod-gui/)
 ### Install the offline version
