@@ -30,8 +30,7 @@ runApp("qmethod-gui") #Run the application
 3. Load the required libraries and run the application
 ```{r}
 # Load shiny, the package for visual interfaces
-library(shiny)   
-# Within quotations, put the name of the folder 
-# where you downloaded the files 'ui.R' and 'server.R'     
-runApp("qmethod-gui") 
+library(shiny)       
+runApp("qmethod-gui")
 ```
+Within quotations in ```runApp("qmethod-gui")```, put the name of the folder where you downloaded the files 'ui.R' and 'server.R' 
