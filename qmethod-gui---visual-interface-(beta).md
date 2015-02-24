@@ -10,7 +10,7 @@ source("http://people.ds.cam.ac.uk/az296/qmethod-gui/qmethod-gui-install.R")
 ```
 The graphical interface will open in your web browser.
 
-<b>This code does the following: it creates a folder named ```qmethod-gui```, downloads the two files for the visual interface (```server.R``` and ```ui.R```), installs the two R packages required for the visual interface (```qmethod``` and [shiny](http://cran.r-project.org/web/packages/shiny/index.html)), loads the two packages, and finally runs the interface, which will open in your web browser.</b>
+<p style="font-size:x-small">This code does the following: it creates a folder named ```qmethod-gui```, downloads the two files for the visual interface (```server.R``` and ```ui.R```), installs the two R packages required for the visual interface (```qmethod``` and [shiny](http://cran.r-project.org/web/packages/shiny/index.html)), loads the two packages, and finally runs the interface, which will open in your web browser.</p>
 
 Once installed, to run it again follow these steps:
 * Open R
