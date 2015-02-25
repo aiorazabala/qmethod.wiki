@@ -103,7 +103,13 @@ You can use the functions `import.q.concourse`, `import.q.sorts`, `import.q.feed
 For more information, see the page on [data management](data-management).
 
 ***
-
+Check that the data is correctly imported.
+```{r}
+# See the number of statements and of Q-sorts:
+dim(mydata)
+# See the whole dataset:
+mydata
+```
 
 #### 7. Explore the correlations between Q-sorts and the factor loadings
 
