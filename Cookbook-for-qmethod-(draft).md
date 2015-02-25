@@ -123,7 +123,7 @@ mydata
 
 ```{r}
 # Create an object called 'results', and put the output 
-of the function qmethod into this object:`
+# of the function 'qmethod' into this object:`
 results <- qmethod(...)
 ```
 
