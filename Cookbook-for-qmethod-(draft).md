@@ -9,7 +9,7 @@ If you already use R, you may be mostly interested in steps 5 and beyond. Please
 
 1. The table shall have the following structure: statements as rows, Q-sorts as columns, and the scores of each Q-sort for each statement in the cells (as in the image).
 ![](http://az296.user.srcf.net/qmethod/csvfile.png)
-2. Export it into [CSV](http://en.wikipedia.org/wiki/Comma-separated_values) format. Any other format is fine, as long as it can be imported in R. CSV is most versatile and the format used in this cookbook.
+2. Export it into [CSV](http://en.wikipedia.org/wiki/Comma-separated_values) format. Any other format is fine, as long as it can be imported in R. CSV is most versatile and is the format used in this cookbook.
  
 Alternatively, if you have introduced your data in PQMethod, find the *.DAT file.
 
