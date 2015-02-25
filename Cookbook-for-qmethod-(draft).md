@@ -249,3 +249,36 @@ results$qdc[which(results$qdc$dist.and.cons == "Distinguishes f1 only"), ]
 ***
 
 #### 9. Export the results
+
+##### A. In R data format
+```{r}
+save(results, file = "myresults.Rdata")
+
+# Load them again
+load("myresults.Rdata")
+```
+
+##### B. Individual tables to be imported into a spreadsheet
+See all the tables in the results that can be exported in [Zabala (2014, pp. 167)](http://journal.r-project.org/archive/2014-2/zabala.pdf), or by looking at the structure of your results ```str(results)```.
+
+```{r}
+# Table of z-scores:
+write.csv(results$zsc, file = "zscores.csv")
+
+# Table of factor scores:
+write.csv(results$zsc_n, file = "factorscores.csv")
+
+# Table of Q-sort factor loadings:
+write.csv(results$loa, file = "loadings.csv")
+```
+
+##### C. Report of all results (text file)
+```{r}
+export.qm(results, file = "myreport.txt", style = "R")
+```
+
+##### D. Report of results (text file) with the structure of a [PQMethod](http://schmolck.userweb.mwn.de/qmethod/pqmanual.htm) report
+This is equivalent to the report in a *.LIS file.
+```{r}
+export.qm(results, file = "myreport-pqm.txt", style = "PQMethod")
+```
