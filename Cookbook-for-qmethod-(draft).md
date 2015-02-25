@@ -127,11 +127,21 @@ results <- qmethod(mydata, nfactors=3)
 round(results$loa, digits=2)
 # See the flagged Q-sorts: those indicating 'TRUE'
 results$flag
-# Alternatively, print the loadings and the flags next to each other
-loa <- cbind(round(results$loa, digits=2), results$flag)
+```
+Additionally, you can print the loadings and the flags next to each other:
+```{r}
+# Indicate with star (*) those Q-sorts flagged
+flag <- apply(results$flag, 2, as.character)
+flag[flag=="FALSE"] <- ""
+flag[flag=="TRUE"] <- "*"
+# Bind loadings and flags
+loa <- cbind(round(results$loa, digits=2), flag)
+# Reorder the columns
 nfactors <- ncol(results$loa)
-col.order <- as.vector(rbind(1:nfactors, (1:nfactors)+nfactors))
+col.order <- as.vector(rbind((1:nfactors)+nfactors, 1:nfactors))
 loa <- loa[col.order]
+# See the table
+loa
 
 ```
 #### 7. Decide upon the number of factors to extract
