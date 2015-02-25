@@ -145,6 +145,19 @@ loa
 
 ```
 #### 7. Decide upon the number of factors to extract
+The following are the criteria suggested in Watts & Stenner to decide on the number of factors.
+1. Eigenvalues, total explained variability, and number of Q-sorts significantly loading
+```{r}
+results$f_char$characteristics
+# Column 'eigenvals': eigenvalues
+# Column 'expl_var':  percentage of explained variability
+# Column 'nload':     number of Q-sorts flagged
+```
+
+2. Screeplot
+```{r}
+screeplot(prcomp(mydata, main="Screeplot of unrotated factors"), type="l")
+```
 #### 8. Run the full analysis
 
 ```{r}
