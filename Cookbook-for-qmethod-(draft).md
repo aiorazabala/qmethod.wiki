@@ -9,9 +9,9 @@ If you already use R, you may be mostly interested in steps 5 and beyond. Please
 
 1. The table shall have the following structure: statements as rows, Q-sorts as columns, and the scores of each Q-sort for each statement in the cells (as in the image).
 ![](http://az296.user.srcf.net/qmethod/csvfile.png)
-2. Export it into [CSV](http://en.wikipedia.org/wiki/Comma-separated_values) format. Any other format is fine, as long as it can be imported in R. CSV is most versatile and is the format used in this cookbook.
+2. Export it into [CSV](http://en.wikipedia.org/wiki/Comma-separated_values) format, for example: `mydata.csv`. Any other format is fine, as long as it can be imported in R. CSV is most versatile and is the format used in this cookbook.
  
-Alternatively, if you have introduced your data in PQMethod, find the *.DAT file.
+Alternatively, if you have introduced your data in PQMethod, find the *.DAT file, e.g. `myproject.dat`.
 
 **Notice**: If you *do not* have one concatenated table as in the above, but only individual, **raw** Q sorts, you can use the `import.q.sorts` function to build such a matrix with items as rows, and participants as columns.
 For more information, see the page on [data management](data-management).
@@ -76,8 +76,21 @@ You have a number of options, depending on the format of your data.
 To import other formats not indicated below (such as SPSS, Excel, or Stata), see [Quick R](http://www.statmethods.net/input/importingdata.html).
 
 ##### a. Import from CSV
+```{r}
+mydata <- read.csv("mydata.csv")
+```
+See `help(read.csv)` for help on additional arguments, such as whether the first row of your data is the name of the columns, etc.
 ##### b. Import from PQMethod
+```{r}
+mydata <- import.pqmethod("myproject.dat")
+```
 ##### c. Introduce it manually
+```{r}
+qsort1 <- c(-1,  0, -2,  0, -2, ...)
+qsort2 <- c(-1,  0, -1, -3,  2, ...)
+...
+mydata <- cbind(qsort1, qsort2, ...)
+```
 ##### d. Import from Raw Q-Sorts as CSV
 
 You can use the functions `import.q.concourse`, `import.q.sorts`, `import.q.feedback` and `build.q.set` to import everything from raw CSV (and TEX) files start your project from scratch, and automatically.
