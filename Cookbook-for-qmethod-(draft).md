@@ -62,10 +62,10 @@ The working directory is where your files are located, and where your results an
 setwd("your_path")
 ```
 
-You should replace `your_path` with the location of your folder, e.g. in **Linux** and **Mac** it will be something like `/home/johnbrown/myQstudy`. 
-In **Windows** it will be something like `C://MyDocuments/MyQStudy`
+You should replace `your_path` with the location of your folder, e.g. in **Linux** and **Mac** it will be something like `setwd("/home/johnbrown/myQstudy")`. 
+In **Windows** it will be something like `setwd("C://MyDocuments/MyQStudy")`
 
-If you are using a GUI such as R Studio, you can set the working directory by using the menus.
+If you are using a GUI such as *R Studio*, you can set the working directory by using the menus. In [RStudio](http://www.rstudio.com/): *Session > Set Working Directory > Choose Directory*.
 
 ***
 
