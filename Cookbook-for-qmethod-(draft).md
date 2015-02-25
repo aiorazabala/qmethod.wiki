@@ -34,21 +34,27 @@ However, all the code you need to know is below.
 ***
 
 
-#### 3. Install and load the package
+#### 3. Install the package (only once)
 
 Copy the code below and paste it in the R console:
 
 ```{r}
-# Install the package (only once)
 install.packages("qmethod")
-# Load the package (every time you run R)
+```
+
+***
+#### 4. Install and load the package (every time you open R)
+
+Copy the code below and paste it in the R console:
+
+```{r}
 library(qmethod)
 ```
 
 ***
 
 
-#### 4. Set your working directory
+#### 5. Set your working directory
 
 This is to indicate the location of your files, i.e. the folder where your data is located, and where your results and plots will be written.
 
@@ -64,7 +70,7 @@ If you are using a GUI such as R Studio, you can set the working directory by us
 ***
 
 
-#### 4. Import your data into R
+#### 6. Import your data into R
 
 You have a number of options, depending on the format of your data. 
 To import other formats not indicated below (such as SPSS, Excel, or Stata), see [Quick R](http://www.statmethods.net/input/importingdata.html).
@@ -80,7 +86,7 @@ For more information, see the page on [data management](data-management).
 ***
 
 
-#### 5. Explore the correlations between Q-sorts and the factor loadings
+#### 7. Explore the correlations between Q-sorts and the factor loadings
 
 ##### 1. Correlations between Q-sorts
 ##### 2. Factor loadings
@@ -94,11 +100,11 @@ results <- qmethod(...)
 ```
 
 
-#### 9. Explore the results
+#### 8. Explore the results
 
 * Using a plot
 * Reordering the factor scores from highest to lowest, for each factor
 * Looking at the table of distinguishing and consensus
 
 
-#### 10. Export the results
+#### 9. Export the results
