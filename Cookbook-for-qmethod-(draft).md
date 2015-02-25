@@ -159,7 +159,8 @@ results$f_char$characteristics
 
 B. Screeplot
 ```{r}
-screeplot(prcomp(mydata, main = "Screeplot of unrotated factors"), type = "l")
+screeplot(prcomp(mydata, main = "Screeplot of unrotated factors"), 
+          type = "l")
 ```
 
 ***
@@ -180,7 +181,8 @@ results <- qmethod(mydata, nfactors = 3)
 distro <- c(-3, -3, -2, -2, -2, -1, -1, -1,  0, ...)
 # Create an object called 'results', and put the output 
 # of the function 'qmethod' into this object:`
-results <- qmethod(mydata, nfactors = 3, forced = FALSE, distribution = distro)
+results <- qmethod(mydata, nfactors = 3, forced = FALSE, 
+                   distribution = distro)
 ```
 
 #### 8. Explore the results
