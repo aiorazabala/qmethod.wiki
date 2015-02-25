@@ -1,5 +1,6 @@
 This is a step-by-step cookbook to run a full Q methodology analysis with the _qmethod_ package, once you have collected your data. 
-If you already use R, you may be mostly interested in steps 5 and beyond. Please send your suggestions for improving this document [by email](mailto:aiora.zabala@gmail.com) or open an issue on [the issue tracker](https://github.com/aiorazabala/qmethod/issues).
+
+Please send your suggestions for improving this document [by email](mailto:aiora.zabala@gmail.com) or open an issue on [the issue tracker](https://github.com/aiorazabala/qmethod/issues).
 
 ***
 
