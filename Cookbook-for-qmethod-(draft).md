@@ -34,7 +34,7 @@ However, all the code you need to know is below.
 ***
 
 
-#### 3. Install and load the _qmethod_ package
+#### 3. Install and load the package
 
 Copy the code below and paste it in the R console:
 
