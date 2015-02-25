@@ -30,9 +30,9 @@ Please send your suggestions for improving this document [by email](mailto:aiora
 ![](http://az296.user.srcf.net/qmethod/csvfile.png)
 2. Export it into [CSV](http://en.wikipedia.org/wiki/Comma-separated_values) format, for example: `mydata.csv`. Any other format is fine, as long as it can be imported in R. CSV is most versatile and is the format used in this cookbook.
  
-Alternatively, if you have introduced your data in PQMethod, find the *.DAT file, e.g. `myproject.dat`.
+Alternatively, if you have introduced your data in [PQMethod](http://schmolck.userweb.mwn.de/qmethod/), find the *.DAT file of your project, e.g. `myproject.dat`.
 
-**Notice**: If you *do not* have one concatenated table as in the above, but only individual, **raw** Q sorts, you can use the `import.q.sorts` function to build such a matrix with items as rows, and participants as columns.
+**Notice**: If you *do not* have one synthetic table as above, but only individual, **raw** Q sorts, you can use the `import.q.sorts` function to build such a matrix with items as rows, and participants as columns.
 For more information, see the page on [data management](data-management).
 
 ***
