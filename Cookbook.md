@@ -49,6 +49,7 @@ If you wish to use a [Graphical User Interface (GUI) for R](http://www.linuxlink
 However, all the code you need to know is below.
 
 ![](http://pluto.huji.ac.il/~msby/StatThink/Screenshots_WinXP/7-R-Console.PNG)
+
 Example of the R console.
 ***
 
@@ -62,7 +63,7 @@ install.packages("qmethod")
 ```
 
 ***
-#### 4. Load the package (every time you open R)
+### 4. Load the package (every time you open R)
 
 Copy the code below and paste it in the R console:
 
@@ -119,11 +120,11 @@ mydata <- cbind(qsort1, qsort2, ...)
 
 #### D. Import from Raw Q-Sorts as CSV
 
-You can use the functions `import.q.concourse`, `import.q.sorts`, `import.q.feedback` and `build.q.set` to import everything from raw CSV (and TEX) files start your project from scratch, and automatically.
+You can use the functions `import.q.concourse`, `import.q.sorts`, `import.q.feedback` and `build.q.set` to import everything from raw *.CSV (and *.TEX) files start your project from scratch, and automatically.
 For more information, see the page on [data management](data-management).
 
 ***
-Check that the data is correctly imported.
+Check that the data is correctly imported:
 ```{r}
 # See the number of statements and of Q-sorts:
 dim(mydata)
@@ -138,6 +139,9 @@ mydata
 ```{r}
 cor(mydata)
 ```
+
+***
+
 ### 8. Explore the factor loadings
 This will help you decide whether to do automatic or manual flagging.
 ```{r}
@@ -170,8 +174,10 @@ loa <- loa[col.order]
 
 # See the table
 loa
-
 ```
+
+***
+
 ### 9. Decide upon the number of factors to extract
 See more about the criteria to decide on the number of factors in [Watts & Stenner (2012, pp.105-110)](http://www.uk.sagepub.com/books/Book234368).
 
@@ -194,7 +200,7 @@ screeplot(prcomp(mydata, main = "Screeplot of unrotated factors"),
 ### 10. Run the final analysis
 Once the final number of factors has been decided, run the analysis again.
 
-The method below uses 'varimax' rotation and Pearson coefficient for the initial correlation by default; you can change these in the arguments ```rotation``` and ```cor.method``` (see ```help(qmethod)``` for full details).
+The method below uses 'varimax' rotation and Pearson coefficient for the initial correlation by default; you can change these in the arguments `rotation` and `cor.method` (see `help(qmethod)` for full details).
 
 #### A. Studies with forced distribution
 ```{r}
@@ -279,17 +285,17 @@ load("myresults.Rdata")
 ```
 
 #### B. Individual tables to be imported into a spreadsheet
-See all the tables in the results that can be exported in [Zabala (2014, pp. 167)](http://journal.r-project.org/archive/2014-2/zabala.pdf), or by looking at the structure of your results ```str(results)```.
+See all the tables in the results that can be exported in [Zabala (2014, pp. 167)](http://journal.r-project.org/archive/2014-2/zabala.pdf), or by looking at the structure of your results `str(results)`.
 
 ```{r}
 # Table of z-scores:
-write.csv(results$zsc, file = "zscores.csv")
+write.csv(results$zsc,   file = "zscores.csv")
 
 # Table of factor scores:
 write.csv(results$zsc_n, file = "factorscores.csv")
 
 # Table of Q-sort factor loadings:
-write.csv(results$loa, file = "loadings.csv")
+write.csv(results$loa,   file = "loadings.csv")
 ```
 
 #### C. Report of all results (text file)
