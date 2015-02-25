@@ -93,6 +93,7 @@ mydata <- import.pqmethod("myproject.dat")
 qsort1 <- c(-1,  0, -2,  0, -2, ...)
 qsort2 <- c(-1,  0, -1, -3,  2, ...)
 ...
+
 # Bind all the Q-sorts together:
 mydata <- cbind(qsort1, qsort2, ...)
 ```
@@ -107,6 +108,7 @@ Check that the data is correctly imported.
 ```{r}
 # See the number of statements and of Q-sorts:
 dim(mydata)
+
 # See the whole dataset:
 mydata
 ```
@@ -125,8 +127,10 @@ This will help you decide whether to do automatic or manual flagging.
 # of the function 'qmethod' into this object
 # (replace the number of factor 'nfactors' as necessary)
 results <- qmethod(mydata, nfactors = 3)
+
 # See the factor loadings
 round(results$loa, digits = 2)
+
 # See the flagged Q-sorts: those indicating 'TRUE'
 results$flag
 ```
@@ -136,12 +140,15 @@ Additionally, you can print the loadings and the flags next to each other:
 flag <- apply(results$flag, 2, as.character)
 flag[flag == "FALSE"] <- ""
 flag[flag == "TRUE"] <- "*"
+
 # Bind loadings and flags
 loa <- cbind(round(results$loa, digits=2), flag)
+
 # Reorder the columns
 nfactors <- ncol(results$loa)
 col.order <- as.vector(rbind((1:nfactors) + nfactors, 1:nfactors))
 loa <- loa[col.order]
+
 # See the table
 loa
 
@@ -181,6 +188,7 @@ results <- qmethod(mydata, nfactors = 3)
 ```{r}
 # Create a vector with the scores of the expected distribution
 distro <- c(-3, -3, -2, -2, -2, -1, -1, -1,  0, ... )
+
 # Create an object called 'results', and put the output 
 # of the function 'qmethod' into this object:`
 results <- qmethod(mydata, nfactors = 3, 
@@ -192,9 +200,52 @@ results <- qmethod(mydata, nfactors = 3,
 
 #### 8. Explore the results
 
-* Using a plot
-* Reordering the factor scores from highest to lowest, for each factor
-* Looking at the table of distinguishing and consensus
+##### A. Summary: general characteristics and factor scores
+```{r}
+summary(results)
+```
 
+##### B. Full results
+See details of all the objects in the results in [Zabala (2014, pp. 167)](http://journal.r-project.org/archive/2014-2/zabala.pdf).
+```{r}
+results
+```
+##### C. Plot the z-scores for statements
+Statements are sorted from highest consensus (bottom) to highest disagreement (top).
+```{r}
+plot(results)
+```
+
+##### D. Reorder the statements from highest to lowest scores for each factor
+```{r}
+# Put z-scores and factor scores together
+scores <- cbind(round(results$zsc, digits=2), results$zsc_n)
+nfactors <- ncol(results$zsc)
+col.order <- as.vector(rbind(1:nfactors, (1:nfactors)+nfactors))
+scores <- scores[col.order]
+scores
+
+# Order the table from highest to lowest z-scores for factor 1
+scores[order(scores$zsc_f1, decreasing = T), ]
+# (to order according to other factors, replace 'f1' for 'f2' etc.)
+```
+
+##### E. Explore the table of distinguishing and consensus statements
+See a detailed explanation of this table in [Zabala (2014, pp. 167-8)](http://journal.r-project.org/archive/2014-2/zabala.pdf).
+```{r}
+# Full table
+results$qdc
+
+# Consensus statements
+results$qdc[which(results$qdc$dist.and.cons == "Consensus"), ]
+
+# Statements distinguishing all factors
+results$qdc[which(results$qdc$dist.and.cons == "Distinguishes all"), ]
+
+# Statements distinguishing factor 1 (for results of > 2 factors)
+results$qdc[which(results$qdc$dist.and.cons == "Distinguishes f1 only"), ]
+```
+
+***
 
 #### 9. Export the results
