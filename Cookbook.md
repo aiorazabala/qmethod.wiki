@@ -2,6 +2,25 @@ This is a step-by-step cookbook to run a full Q methodology analysis with the _q
 
 Please send your suggestions for improving this document [by email](mailto:aiora.zabala@gmail.com) or open an issue on [the issue tracker](https://github.com/aiorazabala/qmethod/issues).
 
+#### Contents
+
+  * [1. Introduce data](#1-introduce-your-data-in-an-external-spreadsheet-software)
+  * Install (only once):
+    * [2. Install R](#2-install-r)
+    * [3. Install 'qmethod'](#3-install-the-package-only-once)
+  * Getting ready: 
+    * [4. Load 'qmethod'](#4-load-the-package-every-time-you-open-r)
+    * [5. Set working directory](#5-set-your-working-directory)
+    * [6. Import data](#6-import-your-data-into-r)
+  * Analysis:
+    * [7. Explore correlations between Q-sorts](#7-explore-the-correlations-between-q-sorts)
+    * [8. Explore factor loadings](#8-explore-the-factor-loadings)
+    * [9. Decide upon the number of factors](#9-decide-upon-the-number-of-factors-to-extract)
+    * [10. Final analysis](#10-run-the-final-analysis)
+  * Results:
+    * [11. Explore results](#11-explore-the-results)
+    * [12. Export results and report](#12-export-the-results)
+
 ***
 
 
@@ -120,7 +139,7 @@ mydata
 ```{r}
 cor(mydata)
 ```
-#### 6. Explore the factor loadings
+#### 8. Explore the factor loadings
 This will help you decide whether to do automatic or manual flagging.
 ```{r}
 # Run the analysis
@@ -154,7 +173,7 @@ loa <- loa[col.order]
 loa
 
 ```
-#### 7. Decide upon the number of factors to extract
+#### 9. Decide upon the number of factors to extract
 See more about the criteria to decide on the number of factors in [Watts & Stenner (2012, pp.105-110)](http://www.uk.sagepub.com/books/Book234368).
 
 ##### A. Eigenvalues, total explained variability, and number of Q-sorts significantly loading
@@ -173,7 +192,7 @@ screeplot(prcomp(mydata, main = "Screeplot of unrotated factors"),
 
 ***
 
-#### 8. Run the final analysis
+#### 10. Run the final analysis
 Once the final number of factors has been decided, run the analysis again.
 
 The method below uses 'varimax' rotation and Pearson coefficient for the initial correlation by default; you can change these in the arguments ```rotation``` and ```cor.method``` (see ```help(qmethod)``` for full details).
@@ -199,7 +218,7 @@ results <- qmethod(mydata, nfactors = 3,
 
 ***
 
-#### 9. Explore the results
+#### 11. Explore the results
 
 ##### A. Summary: general characteristics and factor scores
 ```{r}
@@ -249,7 +268,7 @@ results$qdc[which(results$qdc$dist.and.cons == "Distinguishes f1 only"), ]
 
 ***
 
-#### 10. Export the results
+#### 12. Export the results
 
 ##### A. In R data format
 ```{r}
