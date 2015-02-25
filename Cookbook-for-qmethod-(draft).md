@@ -72,25 +72,31 @@ If you are using a GUI such as *R Studio*, you can set the working directory by 
 
 #### 6. Import your data into R
 
-You have a number of options, depending on the format of your data. 
+You have a number of options, depending on the format of your data. Below are examples of code, you will need to adapt those examples to your particular file names etc.
+
 To import other formats not indicated below (such as SPSS, Excel, or Stata), see [Quick R](http://www.statmethods.net/input/importingdata.html).
 
 ##### a. Import from CSV
+See `help(read.csv)` for help on additional arguments, such as whether the first row of your data is the name of the columns, etc.
 ```{r}
 mydata <- read.csv("mydata.csv")
 ```
-See `help(read.csv)` for help on additional arguments, such as whether the first row of your data is the name of the columns, etc.
+
 ##### b. Import from PQMethod
 ```{r}
 mydata <- import.pqmethod("myproject.dat")
 ```
+
 ##### c. Introduce it manually
 ```{r}
+# Create one vector for each Q-sort:
 qsort1 <- c(-1,  0, -2,  0, -2, ...)
 qsort2 <- c(-1,  0, -1, -3,  2, ...)
 ...
+# Bind all the Q-sorts together:
 mydata <- cbind(qsort1, qsort2, ...)
 ```
+
 ##### d. Import from Raw Q-Sorts as CSV
 
 You can use the functions `import.q.concourse`, `import.q.sorts`, `import.q.feedback` and `build.q.set` to import everything from raw CSV (and TEX) files start your project from scratch, and automatically.
