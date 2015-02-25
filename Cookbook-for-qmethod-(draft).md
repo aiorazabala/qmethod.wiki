@@ -111,6 +111,8 @@ dim(mydata)
 mydata
 ```
 
+***
+
 #### 7. Explore the correlations between Q-sorts and the factor loadings
 
 ##### 1. Correlations between Q-sorts
