@@ -130,7 +130,7 @@ results$flag
 ```
 Additionally, you can print the loadings and the flags next to each other:
 ```{r}
-# Indicate with star (*) those Q-sorts flagged
+# Replace the 'TRUE' values, with a star (*) for those Q-sorts flagged
 flag <- apply(results$flag, 2, as.character)
 flag[flag=="FALSE"] <- ""
 flag[flag=="TRUE"] <- "*"
