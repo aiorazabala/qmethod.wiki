@@ -113,11 +113,27 @@ mydata
 
 ***
 
-#### 7. Explore the correlations between Q-sorts and the factor loadings
+#### 7. Explore the correlations between Q-sorts
+```{r}
+cor(mydata)
+```
+#### 6. Explore the factor loadings
+This will help you decide whether to do automatic or manual flagging.
+```{r}
+# Run the analysis
+# (replace the number of factor 'nfactors' as necessary)
+results <- qmethod(mydata, nfactors=3)
+# See the factor loadings
+round(results$loa, digits=2)
+# See the flagged Q-sorts: those indicating 'TRUE'
+results$flag
+# Alternatively, print the loadings and the flags next to each other
+loa <- cbind(round(results$loa, digits=2), results$flag)
+nfactors <- ncol(results$loa)
+col.order <- as.vector(rbind(1:nfactors, (1:nfactors)+nfactors))
+loa <- loa[col.order]
 
-##### 1. Correlations between Q-sorts
-##### 2. Factor loadings
-#### 6. Decide whether to do automatic flagging or manual flagging
+```
 #### 7. Decide upon the number of factors to extract
 #### 8. Run the full analysis
 
