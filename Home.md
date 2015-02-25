@@ -23,7 +23,7 @@ _(From the reference manual)_
 * The latest code of the package is on [this Github site](https://github.com/aiorazabala/qmethod)
 * The [package reference manual](http://cran.r-project.org/web/packages/qmethod/qmethod.pdf)
 * An introduction to the package, usage, and validation: [Zabala, A., Accepted. _qmethod: a package to analyse human perspectives using Q methodology_. **The R Journal**](http://journal.r-project.org/archive/accepted/zabala.pdf)
-* A [cookbook of _qmethod_ in progress](https://github.com/aiorazabala/qmethod/wiki/Cookbook-for-qmethod-(draft))
+* A [cookbook of _qmethod_](https://github.com/aiorazabala/qmethod/wiki/Cookbook)
 * Suggested best practices in [data management](data-management) for Q studies
 * For those not familiar with R, see a [simple (beta) visual interface](https://github.com/aiorazabala/qmethod/wiki/Graphical-user-interface-for-qmethod-(beta)) to use either online (without installation) or offline
 
