@@ -1,6 +1,6 @@
-This is a step-by-step cookbook to run a full Q methodology analysis with the _qmethod_ package, once you have collected your data. Note that there are also functions to aid the data collection and to organise large multilingual Q studies (more details about these additional functions [here](./Data-management)).
+This is a step-by-step cookbook to run a full Q methodology analysis with the _qmethod_ package, once you have collected your data. 
 
-Please send your suggestions for improving this document [by email](mailto:aiora.zabala@gmail.com) or open an issue on [the issue tracker](https://github.com/aiorazabala/qmethod/issues).
+Note that there are also functions to aid the data collection and to organise large multilingual Q studies (more details about these additional functions [here](./Data-management)). Please send your suggestions for improving this document [by email](mailto:aiora.zabala@gmail.com) or open an issue on [the issue tracker](https://github.com/aiorazabala/qmethod/issues).
 ***
 ### Contents
   * [1. Introduce data](#1-introduce-your-data-in-an-external-spreadsheet-software)
