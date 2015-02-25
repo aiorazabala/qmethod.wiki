@@ -56,7 +56,7 @@ library(qmethod)
 
 #### 5. Set your working directory
 
-This is to indicate the location of your files, i.e. the folder where your data is located, and where your results and plots will be written.
+The working directory is where your files are located, and where your results and plots will be exported.
 
 ```{r}
 setwd("your_path")
