@@ -6,7 +6,7 @@ If you already use R, you may be mostly interested in steps 5 and beyond. Please
 
 #### 1. Introduce your data (in an external spreadsheet software)
 
-1. The table shall have the following structure: statements as rows, Q-sorts as columns, and the scores of each Q-sort for each statement in the cells (see an example in the image).
+1. The table shall have the following structure: statements as rows, Q-sorts as columns, and the scores of each Q-sort for each statement in the cells (as in the image).
 ![](http://az296.user.srcf.net/qmethod/csvfile.png)
 2. Export it into [CSV](http://en.wikipedia.org/wiki/Comma-separated_values) format (highly recommended)
   *Or*, if you have introduced your data in PQMethod, find the *.DAT file.
