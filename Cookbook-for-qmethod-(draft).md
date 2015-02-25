@@ -121,10 +121,12 @@ cor(mydata)
 This will help you decide whether to do automatic or manual flagging.
 ```{r}
 # Run the analysis
+# Create an object called 'results', and put the output 
+# of the function 'qmethod' into this object
 # (replace the number of factor 'nfactors' as necessary)
-results <- qmethod(mydata, nfactors=3)
+results <- qmethod(mydata, nfactors = 3)
 # See the factor loadings
-round(results$loa, digits=2)
+round(results$loa, digits = 2)
 # See the flagged Q-sorts: those indicating 'TRUE'
 results$flag
 ```
@@ -132,13 +134,13 @@ Additionally, you can print the loadings and the flags next to each other:
 ```{r}
 # Replace the 'TRUE' values, with a star (*) for those Q-sorts flagged
 flag <- apply(results$flag, 2, as.character)
-flag[flag=="FALSE"] <- ""
-flag[flag=="TRUE"] <- "*"
+flag[flag == "FALSE"] <- ""
+flag[flag == "TRUE"] <- "*"
 # Bind loadings and flags
 loa <- cbind(round(results$loa, digits=2), flag)
 # Reorder the columns
 nfactors <- ncol(results$loa)
-col.order <- as.vector(rbind((1:nfactors)+nfactors, 1:nfactors))
+col.order <- as.vector(rbind((1:nfactors) + nfactors, 1:nfactors))
 loa <- loa[col.order]
 # See the table
 loa
@@ -157,19 +159,29 @@ results$f_char$characteristics
 
 B. Screeplot
 ```{r}
-screeplot(prcomp(mydata, main="Screeplot of unrotated factors"), type="l")
+screeplot(prcomp(mydata, main = "Screeplot of unrotated factors"), type = "l")
 ```
 
 ***
 
 #### 8. Run the full analysis
+Once the final number of factors has been decided, run the analysis again. This method uses 'varimax' rotation and Pearson coefficient for the initial correlation by default; you can change these in the arguments ```rotation``` and ```cor.method``` (see ```help(qmethod)``` for full details).
 
+##### A. Studies with forced distribution
 ```{r}
 # Create an object called 'results', and put the output 
 # of the function 'qmethod' into this object:`
-results <- qmethod(...)
+results <- qmethod(mydata, nfactors = 3)
 ```
 
+##### A. Studies with non-forced distribution
+```{r}
+# Create a vector with the scores of the expected distribution
+distro <- c(-3, -3, -2, -2, -2, -1, -1, -1,  0, ...)
+# Create an object called 'results', and put the output 
+# of the function 'qmethod' into this object:`
+results <- qmethod(mydata, nfactors = 3, forced = FALSE, distribution = distro)
+```
 
 #### 8. Explore the results
 
