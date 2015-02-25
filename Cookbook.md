@@ -199,7 +199,7 @@ results <- qmethod(mydata, nfactors = 3,
 
 ***
 
-#### 8. Explore the results
+#### 9. Explore the results
 
 ##### A. Summary: general characteristics and factor scores
 ```{r}
@@ -249,7 +249,7 @@ results$qdc[which(results$qdc$dist.and.cons == "Distinguishes f1 only"), ]
 
 ***
 
-#### 9. Export the results
+#### 10. Export the results
 
 ##### A. In R data format
 ```{r}
