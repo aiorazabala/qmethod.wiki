@@ -122,7 +122,8 @@ mydata
 #### 8. Run the full analysis
 
 ```{r}
-# Create an object called 'results', and put the output of the function qmethod into this object:`
+# Create an object called 'results', and put the output 
+of the function qmethod into this object:`
 results <- qmethod(...)
 ```
 
