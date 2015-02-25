@@ -30,9 +30,8 @@ runApp("qmethod-gui") #Run the application
 2. Download these two files in the above folder:
 [http://people.ds.cam.ac.uk/az296/qmethod-gui/server.R](http://people.ds.cam.ac.uk/az296/qmethod-gui/server.R)
 [http://people.ds.cam.ac.uk/az296/qmethod-gui/ui.R](http://people.ds.cam.ac.uk/az296/qmethod-gui/ui.R)
-3. Load the required libraries and run the application:
+3. Load the required library and run the application:
 ```{r}
-# Load shiny, the package for visual interfaces
 library(shiny)       
 runApp("qmethod-gui")
 ```
