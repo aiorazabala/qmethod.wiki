@@ -145,7 +145,7 @@ loa
 
 ```
 #### 7. Decide upon the number of factors to extract
-See more about the criteria to decide on the number of factors in (Watts & Stenner)[http://www.uk.sagepub.com/books/Book234368].
+See more about the criteria to decide on the number of factors in [Watts & Stenner](http://www.uk.sagepub.com/books/Book234368).
 
 1. Eigenvalues, total explained variability, and number of Q-sorts significantly loading
 ```{r}
