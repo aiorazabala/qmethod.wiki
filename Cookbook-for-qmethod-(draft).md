@@ -76,18 +76,18 @@ You have a number of options, depending on the format of your data. Below are ex
 
 To import other formats not indicated below (such as SPSS, Excel, or Stata), see [Quick R](http://www.statmethods.net/input/importingdata.html).
 
-##### a. Import from CSV
+##### A. Import from CSV
 See `help(read.csv)` for help on additional arguments, such as whether the first row of your data is the name of the columns, etc.
 ```{r}
 mydata <- read.csv("mydata.csv")
 ```
 
-##### b. Import from PQMethod
+##### B. Import from PQMethod
 ```{r}
 mydata <- import.pqmethod("myproject.dat")
 ```
 
-##### c. Introduce it manually
+##### C. Introduce it manually
 ```{r}
 # Create one vector for each Q-sort:
 qsort1 <- c(-1,  0, -2,  0, -2, ...)
@@ -97,7 +97,7 @@ qsort2 <- c(-1,  0, -1, -3,  2, ...)
 mydata <- cbind(qsort1, qsort2, ...)
 ```
 
-##### d. Import from Raw Q-Sorts as CSV
+##### D. Import from Raw Q-Sorts as CSV
 
 You can use the functions `import.q.concourse`, `import.q.sorts`, `import.q.feedback` and `build.q.set` to import everything from raw CSV (and TEX) files start your project from scratch, and automatically.
 For more information, see the page on [data management](data-management).
@@ -149,7 +149,7 @@ loa
 #### 7. Decide upon the number of factors to extract
 See more about the criteria to decide on the number of factors in [Watts & Stenner (2012, pp.105-110)](http://www.uk.sagepub.com/books/Book234368).
 
-A. Eigenvalues, total explained variability, and number of Q-sorts significantly loading
+##### A. Eigenvalues, total explained variability, and number of Q-sorts significantly loading
 ```{r}
 results$f_char$characteristics
 # Column 'eigenvals': eigenvalues
@@ -157,7 +157,7 @@ results$f_char$characteristics
 # Column 'nload':     number of Q-sorts flagged
 ```
 
-B. Screeplot
+##### B. Screeplot
 ```{r}
 screeplot(prcomp(mydata, main = "Screeplot of unrotated factors"), 
           type = "l")
@@ -165,8 +165,10 @@ screeplot(prcomp(mydata, main = "Screeplot of unrotated factors"),
 
 ***
 
-#### 8. Run the full analysis
-Once the final number of factors has been decided, run the analysis again. This method uses 'varimax' rotation and Pearson coefficient for the initial correlation by default; you can change these in the arguments ```rotation``` and ```cor.method``` (see ```help(qmethod)``` for full details).
+#### 8. Run the final analysis
+Once the final number of factors has been decided, run the analysis again.
+
+The method below uses 'varimax' rotation and Pearson coefficient for the initial correlation by default; you can change these in the arguments ```rotation``` and ```cor.method``` (see ```help(qmethod)``` for full details).
 
 ##### A. Studies with forced distribution
 ```{r}
@@ -175,15 +177,18 @@ Once the final number of factors has been decided, run the analysis again. This 
 results <- qmethod(mydata, nfactors = 3)
 ```
 
-##### A. Studies with non-forced distribution
+##### B. Studies with non-forced distribution
 ```{r}
 # Create a vector with the scores of the expected distribution
-distro <- c(-3, -3, -2, -2, -2, -1, -1, -1,  0, ...)
+distro <- c(-3, -3, -2, -2, -2, -1, -1, -1,  0, ... )
 # Create an object called 'results', and put the output 
 # of the function 'qmethod' into this object:`
-results <- qmethod(mydata, nfactors = 3, forced = FALSE, 
+results <- qmethod(mydata, nfactors = 3, 
+                   forced = FALSE, 
                    distribution = distro)
 ```
+
+***
 
 #### 8. Explore the results
 
