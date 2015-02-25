@@ -43,7 +43,7 @@ install.packages("qmethod")
 ```
 
 ***
-#### 4. Install and load the package (every time you open R)
+#### 4. Load the package (every time you open R)
 
 Copy the code below and paste it in the R console:
 
