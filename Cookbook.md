@@ -49,7 +49,7 @@ If you wish to use a [Graphical User Interface (GUI) for R](http://www.linuxlink
 However, all the code you need to know is below.
 
 ![](http://pluto.huji.ac.il/~msby/StatThink/Screenshots_WinXP/7-R-Console.PNG)
-
+Example of the R console.
 ***
 
 
