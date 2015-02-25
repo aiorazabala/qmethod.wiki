@@ -2,7 +2,7 @@ This is a step-by-step cookbook to run a full Q methodology analysis with the _q
 
 Please send your suggestions for improving this document [by email](mailto:aiora.zabala@gmail.com) or open an issue on [the issue tracker](https://github.com/aiorazabala/qmethod/issues).
 ***
-#### Contents
+### Contents
   * [1. Introduce data](#1-introduce-your-data-in-an-external-spreadsheet-software)
   * Install (only once):
     * [2. Install R](#2-install-r)
@@ -23,7 +23,7 @@ Please send your suggestions for improving this document [by email](mailto:aiora
 ***
 
 
-#### 1. Introduce your data (in an external spreadsheet software)
+### 1. Introduce your data (in an external spreadsheet software)
 
 
 1. The table shall have the following structure: statements as rows, Q-sorts as columns, and the scores of each Q-sort for each statement in the cells (as in the image).
@@ -38,7 +38,7 @@ For more information, see the page on [data management](data-management).
 ***
 
 
-#### 2. Install R
+### 2. Install R
 
 * [In Linux](http://cran.r-project.org/bin/linux/)
 * [In Windows](http://cran.r-project.org/bin/windows/base/)
@@ -53,7 +53,7 @@ Example of the R console.
 ***
 
 
-#### 3. Install the package (only once)
+### 3. Install the package (only once)
 
 Copy the code below and paste it in the R console:
 
@@ -73,7 +73,7 @@ library(qmethod)
 ***
 
 
-#### 5. Set your working directory
+### 5. Set your working directory
 
 The working directory is where your files are located, and where your results and plots will be exported.
 
@@ -84,29 +84,29 @@ setwd("your_path")
 You should replace `your_path` with the location of your folder. In **Linux** and **Mac** it will be something like `setwd("/home/johnbrown/MyQstudy")`. 
 In **Windows** it will be something like `setwd("C://MyDocuments/MyQStudy")`
 
-If you are using a GUI such as *R Studio*, you can set the working directory by using the menus. In [RStudio](http://www.rstudio.com/): *Session > Set Working Directory > Choose Directory*.
+If you are using a GUI such as *R Studio*, you can set the working directory by using the menus. In [RStudio](http://www.rstudio.com/) go to *Session > Set Working Directory > Choose Directory*.
 
 ***
 
 
-#### 6. Import your data into R
+### 6. Import your data into R
 
-You have a number of options, depending on the format of your data. Below are examples of code, you will need to adapt those examples to your particular file names etc.
+You have a number of options, depending on the format of your data.
 
-To import other formats not indicated below (such as SPSS, Excel, or Stata), see [Quick R](http://www.statmethods.net/input/importingdata.html).
+Below are examples of code, you will need to adapt those examples to your particular file names etc. To import other formats not indicated below (such as SPSS, Excel, or Stata), see [Quick R](http://www.statmethods.net/input/importingdata.html).
 
-##### A. Import from CSV
+#### A. Import from CSV
 See `help(read.csv)` for help on additional arguments, such as whether the first row of your data is the name of the columns, etc.
 ```{r}
 mydata <- read.csv("mydata.csv")
 ```
 
-##### B. Import from PQMethod
+#### B. Import from PQMethod
 ```{r}
 mydata <- import.pqmethod("myproject.dat")
 ```
 
-##### C. Introduce it manually
+#### C. Introduce it manually
 ```{r}
 # Create one vector for each Q-sort:
 qsort1 <- c(-1,  0, -2,  0, -2, ...)
@@ -117,7 +117,7 @@ qsort2 <- c(-1,  0, -1, -3,  2, ...)
 mydata <- cbind(qsort1, qsort2, ...)
 ```
 
-##### D. Import from Raw Q-Sorts as CSV
+#### D. Import from Raw Q-Sorts as CSV
 
 You can use the functions `import.q.concourse`, `import.q.sorts`, `import.q.feedback` and `build.q.set` to import everything from raw CSV (and TEX) files start your project from scratch, and automatically.
 For more information, see the page on [data management](data-management).
@@ -134,11 +134,11 @@ mydata
 
 ***
 
-#### 7. Explore the correlations between Q-sorts
+### 7. Explore the correlations between Q-sorts
 ```{r}
 cor(mydata)
 ```
-#### 8. Explore the factor loadings
+### 8. Explore the factor loadings
 This will help you decide whether to do automatic or manual flagging.
 ```{r}
 # Run the analysis
@@ -172,10 +172,10 @@ loa <- loa[col.order]
 loa
 
 ```
-#### 9. Decide upon the number of factors to extract
+### 9. Decide upon the number of factors to extract
 See more about the criteria to decide on the number of factors in [Watts & Stenner (2012, pp.105-110)](http://www.uk.sagepub.com/books/Book234368).
 
-##### A. Eigenvalues, total explained variability, and number of Q-sorts significantly loading
+#### A. Eigenvalues, total explained variability, and number of Q-sorts significantly loading
 ```{r}
 results$f_char$characteristics
 # Column 'eigenvals': eigenvalues
@@ -183,7 +183,7 @@ results$f_char$characteristics
 # Column 'nload':     number of Q-sorts flagged
 ```
 
-##### B. Screeplot
+#### B. Screeplot
 ```{r}
 screeplot(prcomp(mydata, main = "Screeplot of unrotated factors"), 
           type = "l")
@@ -191,19 +191,19 @@ screeplot(prcomp(mydata, main = "Screeplot of unrotated factors"),
 
 ***
 
-#### 10. Run the final analysis
+### 10. Run the final analysis
 Once the final number of factors has been decided, run the analysis again.
 
 The method below uses 'varimax' rotation and Pearson coefficient for the initial correlation by default; you can change these in the arguments ```rotation``` and ```cor.method``` (see ```help(qmethod)``` for full details).
 
-##### A. Studies with forced distribution
+#### A. Studies with forced distribution
 ```{r}
 # Create an object called 'results', and put the output 
 # of the function 'qmethod' into this object:`
 results <- qmethod(mydata, nfactors = 3)
 ```
 
-##### B. Studies with non-forced distribution
+#### B. Studies with non-forced distribution
 ```{r}
 # Create a vector with the scores of the expected distribution
 distro <- c(-3, -3, -2, -2, -2, -1, -1, -1,  0, ... )
@@ -217,25 +217,26 @@ results <- qmethod(mydata, nfactors = 3,
 
 ***
 
-#### 11. Explore the results
+### 11. Explore the results
 
-##### A. Summary: general characteristics and factor scores
+#### A. Summary: general characteristics and factor scores
 ```{r}
 summary(results)
 ```
 
-##### B. Full results
+#### B. Full results
 See details of all the objects in the results in [Zabala (2014, pp. 167)](http://journal.r-project.org/archive/2014-2/zabala.pdf).
 ```{r}
 results
 ```
-##### C. Plot the z-scores for statements
+
+#### C. Plot the z-scores for statements
 Statements are sorted from highest consensus (bottom) to highest disagreement (top).
 ```{r}
 plot(results)
 ```
 
-##### D. Reorder the statements from highest to lowest scores for each factor
+#### D. Reorder the statements from highest to lowest scores for each factor
 ```{r}
 # Put z-scores and factor scores together
 scores <- cbind(round(results$zsc, digits=2), results$zsc_n)
@@ -249,7 +250,7 @@ scores[order(scores$zsc_f1, decreasing = T), ]
 # (to order according to other factors, replace 'f1' for 'f2' etc.)
 ```
 
-##### E. Explore the table of distinguishing and consensus statements
+#### E. Explore the table of distinguishing and consensus statements
 See a detailed explanation of this table in [Zabala (2014, pp. 167-8)](http://journal.r-project.org/archive/2014-2/zabala.pdf).
 ```{r}
 # Full table
@@ -267,9 +268,9 @@ results$qdc[which(results$qdc$dist.and.cons == "Distinguishes f1 only"), ]
 
 ***
 
-#### 12. Export the results
+### 12. Export the results
 
-##### A. In R data format
+#### A. In R data format
 ```{r}
 save(results, file = "myresults.Rdata")
 
@@ -277,7 +278,7 @@ save(results, file = "myresults.Rdata")
 load("myresults.Rdata")
 ```
 
-##### B. Individual tables to be imported into a spreadsheet
+#### B. Individual tables to be imported into a spreadsheet
 See all the tables in the results that can be exported in [Zabala (2014, pp. 167)](http://journal.r-project.org/archive/2014-2/zabala.pdf), or by looking at the structure of your results ```str(results)```.
 
 ```{r}
@@ -291,12 +292,12 @@ write.csv(results$zsc_n, file = "factorscores.csv")
 write.csv(results$loa, file = "loadings.csv")
 ```
 
-##### C. Report of all results (text file)
+#### C. Report of all results (text file)
 ```{r}
 export.qm(results, file = "myreport.txt", style = "R")
 ```
 
-##### D. Report of results (text file) with the structure of a [PQMethod](http://schmolck.userweb.mwn.de/qmethod/pqmanual.htm) report
+#### D. Report of results (text file) with the structure of a [PQMethod](http://schmolck.userweb.mwn.de/qmethod/pqmanual.htm) report
 This is equivalent to the report in a *.LIS file.
 ```{r}
 export.qm(results, file = "myreport-pqm.txt", style = "PQMethod")
