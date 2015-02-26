@@ -8,7 +8,7 @@ It is used across social, health, and environmental studies. See further about t
 
 This package performs the analysis of Q methodology data using principal components analysis and varimax rotation (replaceable by other rotations). See a [graphical interface (beta)](https://github.com/aiorazabala/qmethod/wiki/Graphical-user-interface-for-qmethod-(beta)).
 
-_(From the reference manual)_
+_(From the package reference manual)_
 
 > The following steps of the analysis correspond to separate functions: factor loadings for Q-sorts, automatic flagging of Q-sorts (manual flagging is optional), z-scores and factor scores for statements, distinguishing and consensus statements, and general characteristics of the factors. 
 > The function _qmethod_ wraps them all.
