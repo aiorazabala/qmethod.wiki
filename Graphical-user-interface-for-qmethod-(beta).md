@@ -35,4 +35,4 @@ runApp("qmethod-gui") # 3. Run the application
 library(shiny)       
 runApp("qmethod-gui")
 ```
-Within quotations in ```runApp("qmethod-gui")```, put the name of the folder created in step 1---where you downloaded the files ```'ui.R'``` and ```'server.R'```. This folder can take any name, e.g. ```"myqmethod-gui"```.
+Within quotations in ```runApp("qmethod-gui")```, put the name of the folder created in step 1—where you downloaded the files ```'ui.R'``` and ```'server.R'```. This folder can take any name, e.g. ```"myqmethod-gui"```.
