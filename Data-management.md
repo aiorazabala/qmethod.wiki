@@ -2,7 +2,7 @@ A Q study can quickly involve quite a lot of different kinds of interrelated  da
 This page suggests some **best practices** for *reproducible*, *cumulative* and *systematic* Q research, as developed during the first [keyneson](https://github.com/maxheld83/keyneson) study.
 
 These best practices can be best implemented using the import functions `import.q.concourse`, `build.q.set`, `import.q.sorts`, `import.q.feedback` and the print function `make.cards`, allowing for a **one-stop-shop** development, iteration and administration of a Q study.
-However, nothing in the R Package `qmethod` *requires* that you follow these best practices; functions are generic and applicable to a wide number of use cases.
+However, nothing in the R Package `qmethod` *requires* that you follow these best practices; functions are generic and applicable to a wide range of use cases.
 
 Not all of these practices and facilities will be immediately appropriate for all studies, especially small and ad-hoc studies.
 However, as Q methodology grows and consolidates, more researchers may confront similar challenges to which these best practices provide preliminary solutions.
@@ -24,7 +24,7 @@ In spite of the great diversity of approaches to Q methodology, some criteria of
   - that the sampling of a *Q set* from a concourse be documented and justified,
   - that the *condition of instruction* be documented or
   - that the data entry, verification and cleaning of *Q sorts* be (programmatically) documented.
-  While the concept of [external validity](https://en.wikipedia.org/wiki/External_validity) does not easily apply to a Q study of *subjectivity*, reproducible Q research may also involve a replication of a given Q study, with other people, or at another time.
+  While concepts of [external validity](https://en.wikipedia.org/wiki/External_validity) or test/retest reliability do not easily apply to a Q study of *subjectivity*, reproducible Q research may also involve a replication of a given Q study, with other people, or at another time.
 2. **Cumulativeness**.
   Q studies, as other research, should build on, or be informed by previous work in a systematic way.
   A concourse theory of communication (Stephenson 1978), on which Q methodology is premised, especially, may suggest that any scientific attempt to tap in this multitude of subjective statements should build on past attempts at doing so, and be open to future revisions.  
@@ -61,7 +61,7 @@ A full item wording file may simply look like this:
 Labor is not a commodity.
 ```
 
-The import function `import.q.concourse` included with the R package `qmethod` expects `*.tex` as a file extension (which stands for the [LaTeX typesetting language](http://www.latex-project.org), but LaTeX markup is strictly optional.
+The import function `import.q.concourse` included with the R package `qmethod` expects `*.TEX` as a file extension (which stands for the [LaTeX typesetting language](http://www.latex-project.org), but LaTeX markup is strictly optional.
 If you wish to use LaTeX formatting, you can just add markup as in a normal LaTeX file, with no preamble or other declarations needed.
 For example,
 
@@ -109,7 +109,7 @@ To record participant Q sorts, it would often be too cumbersome to refer to item
 Instead, researchers will usually enter some short identifier to record a participants Q sort.
 
 In some settings, it may also *not* be advisable to have participants see the above *item handles*, because these *meaningful* snippets may be understood as additional stimulus by participants, and affect their sorts in unintended ways.
-(This may be a similar effect to using Q cards made from different material, or in different colors for different items).
+(This may be a similar effect to using Q-cards made from different material, or in different colors for different items).
 
 For that reason, a unintelligible identifier, or **ID** may be advisable to refer to items for Q sort administration.
 
@@ -148,7 +148,7 @@ The import functions `import.q.sorts`, `import.q.feedback` and the printing func
     ```
     
     the hash value created by `make.cards` and expected by input functions will *automatically* change, thus negating the possibility of confusing one item version for another.
-    Using hash values (and proper versioning), researchers will always know exactly what variant of an item people saw and sorted.
+    Using hash values (and proper version control), researchers will always know exactly what variant of an item people saw and sorted.
 
 This is how items created by `make.cards` using an **ID** look like (in this case, a *manual* ID):
 
@@ -242,8 +242,8 @@ This is where you store **item feedback** received from participants.
 The idea of these files is that such item feedback may be instructive in later factor interpretations, during which it can be called programmatically.
 
 - Files named after the participant who provided the feedback (or a pseudonym), such as `JohnDoe.csv`
-- Files are `*.csv`, or comma-separated values files, that can be produced in most spreadsheet editors.
-- As per `import.q.feedback` they include columns for the *ID*, *feedback*, and whether said feedback was just a *correction* (such as a typo), which may not be of greater interest to the researcher in later analysis.
+- Files are `*.CSV`, or comma-separated values files, that can be produced in most spreadsheet editors.
+- As per `import.q.feedback` they include columns for the *ID*, *feedback*, and whether said feedback was just a *correction* (such as a typo), which may *not* be of greater interest to the researcher in later analysis.
 - The first row includes headers.
 - Item feedback is best enclosed in `" "` to allow for commas *within* a piece of feedback.
 
@@ -258,12 +258,12 @@ i02,"There is a typo here!",TRUE
 
 #### Q Sorts Files
 
-This is where you record raw Q sorts, as prepared by participants.
+This is where you record raw Q-sorts, as prepared by participants.
 
-- Files named after the participant who provided the Q sort (or a pseudonym), such as `JohnDoe.csv`
-- Files are `*.csv`, or comma-separated values files, that can be produced in most spreadsheet editors.
+- Files named after the participant who provided the Q-sort (or a pseudonym), such as `JohnDoe.csv`
+- Files are `*.CSV`, or comma-separated values files, that can be produced in most spreadsheet editors.
 - As per `import.q.sorts` they start with the actual q sorts in the first line (no header).
-- Columns are rank orders from the Q sort (say, `-4` to `+4`), rows are (as in Q sorts) meaningless, and cells include items by their *ID*s.
+- Columns are rank orders from the Q-sort (say, `-4` to `+4`), rows are (as in Q-sorts) meaningless, and cells include items by their *ID*s.
 
 A very simple file may look like this:
 
@@ -280,7 +280,7 @@ This is where you save actual full item wordings.
 
 - Files are named according the item handle, such as `life-with-q.tex`.
 - Item handles (and file names) should not include any special characters or spaces.
-- Items should be saved as `*.tex`, but need not include LaTeX markup –– just text suffices.
+- Items should be saved as `*.TEX`, but need not include LaTeX markup --- just text suffices.
   (see above)
 
 A very simple file may look like this:
@@ -307,7 +307,7 @@ i05,video
 ```
 
 
-If Q set is a selected from a concourse using structured sampling, that sampling subset may also be saved as a `*.csv`, to enable others to reproduce it.
+If a Q set is a selected from a concourse using structured sampling, that sampling subset may also be saved as a `*.csv`, to enable others to reproduce it.
 Conventions are not important, so as long as the file is correctly read in and modified as expected for input in `build.q.set`.
 An sampling structure file may include arbitrary additional columns, but should include the `item handles`.
 
@@ -352,13 +352,13 @@ Maintaining such a directory structure and the below file types has a number of 
   - Q set (or sample): the logic for a structured sample, or the algorithm for an unstructured sample, some theoretical background, etc.
   - Concourse: the gathering method, sources, etc.
   Popular Git hoster [GitHub](http://www.github.com) offers *Wikis* that can be attached to each repository as a convenient way to store this kind of meta-information.
-  Wikis, themselves can also be added as submodules, relating any given meta information (say, some version of a sampling structure) to a specific version of a repository (say, a Q set).
+  Wikis themselves can also be added as submodules, relating any given meta information (say, some version of a sampling structure) to a specific version of a repository (say, a Q set).
 - Make them **Open**.
   If you have all of your data in raw form, version controlled and well documented, current collaborative technologies such as [GitHub](http://www.github.com) offer great ways for collaboration:
   - Other researchers can *fork* your Q set or concourse to develop their own, related versions.
   - Other researchers can suggest edits or additions to your Q set or concourse in *pull requests*.
   - Other researchers or the wider public can comment in *issues* on existing items and samples, or suggest new ones.
-  In the *permissionless* spirit of Open Source software development, these conventions allow everyone to contribute or comment --– but they do not force the original author to accept any of the changes.
+  In the *permissionless* spirit of Open Source software development, these conventions allow everyone to contribute or comment --- but they do not force the original author to accept any of the changes.
 
 
 ### With Everything, Please
