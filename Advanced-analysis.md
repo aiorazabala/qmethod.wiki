@@ -17,17 +17,17 @@ loa <- as.data.frame(unclass(principal(lipset[[1]],
                                        rotate = "varimax")$loadings))
 loa # Inspect the loadings
 
-  # Invert the loadings if necessary
+  # Invert the loadings if necessary:
 loa[1] <- -loa[1] # This example inverts the sign of the first factor 
                   # replace 1 with the number of the factor to invert
 ```
 ##### 3. Flagging (either a) or b) )
 ###### 3.a) Calculate automatic flagging and then modify any of the flags
-*Note: for a better inspection of flags, see how to print the loadings next to the flags [here](https://github.com/aiorazabala/qmethod/wiki/Cookbook#8-explore-the-factor-loadings)
+*Note: for an easier inspection of flags, see how to print the loadings next to the flags [here](https://github.com/aiorazabala/qmethod/wiki/Cookbook#8-explore-the-factor-loadings)
 ```{r}
-flagged <- qflag(loa = loa, nstat = 33)
+flagged <- qflag(loa = loa, nstat = 33) # Automatic flagging
 flagged # Inspect the automatic flags
-  # Modify flags
+  # Modify flags:
 flagged["FR9", 3] <- FALSE # This example eliminates the flag 
                            # for Q-sort FR9 in factor 3
 ```
