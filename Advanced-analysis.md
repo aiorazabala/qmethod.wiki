@@ -4,7 +4,7 @@ To run more advanced analysis and assess the results at each step, the analysis 
 
 #### Manual manipulation of Q-sort loadings and/or manual flagging
 The following is sample code to run the analysis step-by-step. To adapt to your data, replace `lipset[[1]]` with your dataset, and adjust the value of `nfactors` where necessary.
-##### 1. Load your data and the required libraries
+##### 1. Load your data and the library
 ```{r}
 data(lipset) # sample data
 library(qmethod)
