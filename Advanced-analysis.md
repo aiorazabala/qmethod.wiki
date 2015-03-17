@@ -31,7 +31,7 @@ mflagged <- qflag(loa = mloa, nstat = 33) # Automatic flagging
 mflagged # Inspect the automatic flags
 # Modify flags:
 mflagged["FR9", 3] <- FALSE # This example eliminates the flag 
-                           # for Q-sort FR9 in factor 3
+                            # for Q-sort FR9 in factor 3
 ```
 
 ###### 3.b. Generate a completely new set of flags
