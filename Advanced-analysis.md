@@ -22,7 +22,7 @@ mloa[1] <- -mloa[1] # This example inverts the sign of the first factor
 ```
 ##### 3. Manual flagging (either a. or b.)
 ###### 3.a. Calculate automatic flagging and then modify any of the flags
-*Note: for an easier inspection of flags, see how to print the loadings next to the flags [here](https://github.com/aiorazabala/qmethod/wiki/Cookbook#8-explore-the-factor-loadings).
+Note: for an easier inspection of flags, see how to print the loadings next to the flags [here](https://github.com/aiorazabala/qmethod/wiki/Cookbook#8-explore-the-factor-loadings).
 ```{r}
 mflagged <- qflag(loa = mloa, nstat = 33) # Automatic flagging
 mflagged # Inspect the automatic flags
