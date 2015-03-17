@@ -12,8 +12,8 @@ library(qmethod)
 ##### 2. Calculate (and manipulate) Q-sort factor loadings
 ```{r}
 factors <- 3 # The number of factors to extract and rotate
-# The following runs Q analysis and extracts the 
-# default factor loadings only:
+# The following runs Q analysis and extracts the default
+# factor loadings only:
 mloa <- qmethod(lipset[[1]], 
                 nfactors = factors,
                 rotation = "varimax", 
