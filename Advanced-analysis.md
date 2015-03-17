@@ -20,7 +20,7 @@ mloa <- qmethod(lipset[[1]],
 mloa # Inspect the loadings
 # Invert the loadings if necessary:
 mloa[1] <- -mloa[1] # This example inverts the sign of the first factor 
-                  # replace 1 with the number of the factor to invert
+                    # replace 1 with the number of the factor to invert
 ```
 ##### 3. Manual flagging (either a. or b.)
 ###### 3.a. Calculate automatic flagging and then modify any of the flags
