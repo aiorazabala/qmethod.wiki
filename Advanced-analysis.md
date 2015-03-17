@@ -18,7 +18,7 @@ loa <- as.data.frame(unclass(principal(lipset[[1]],
                                        rotate = "varimax")$loadings))
 loa # Inspect the loadings
 
-# 2.b *Invert* the loadings if necessary
+  # Invert the loadings if necessary
 loa[1] <- -loa[1] # This example inverts the sign of the first factor 
                   # replace 1 with the number of the factor to invert
 
