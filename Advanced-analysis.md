@@ -16,7 +16,7 @@ factors <- 3 # The number of factors to extract and rotate
 # factor loadings only:
 mloa <- qmethod(lipset[[1]], 
                 nfactors = factors,
-                rotation = "varimax", 
+                rotation = "varimax", # Can be replaced by "none"
                 forced = TRUE)$loa
 mloa # Inspect the loadings
 # Invert the loadings if necessary:
