@@ -143,7 +143,7 @@ cor(mydata)
 ***
 
 ### 8. Explore the factor loadings
-This will help you decide whether to do automatic or manual flagging. For details on how to run the analysis with manual flagging or how to change the loadings, see [Advanced analysis](https://github.com/aiorazabala/qmethod/wiki/Advanced-analysis), and then jump to step [11 Explore the results](#11-explore-the-results).
+This will help you decide whether to do automatic or manual flagging. For details on how to run the analysis with manual flagging or how to change the loadings, see [Advanced analysis](https://github.com/aiorazabala/qmethod/wiki/Advanced-analysis).
 ```{r}
 # Run the analysis
 # Create an object called 'results', and put the output 
