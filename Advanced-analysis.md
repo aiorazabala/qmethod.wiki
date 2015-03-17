@@ -51,8 +51,8 @@ rownames(mflagged) <- rownames(mloa)
 results <- qzscores(lipset[[1]], 
                   nfactors = factors, 
                   forced   = TRUE,
-                  flagged  = mflagged, # modified flags in 'mflagged'
-                  loa      = mloa)     # modified loadings in 'mloa'
+                  flagged  = mflagged, # modified flags
+                  loa      = mloa)     # modified loadings
 results # See your results
 ```
 
