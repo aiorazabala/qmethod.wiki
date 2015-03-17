@@ -8,13 +8,12 @@ The following is sample code to run the analysis step-by-step. To adapt to your 
 ```{r}
 data(lipset) # sample data
 library(qmethod)
-library(psych) # required to calculate the loadings
 ```
 ##### 2. Calculate (and manipulate) Q-sort factor loadings
 ```{r}
-mloa <- as.data.frame(unclass(principal(lipset[[1]], 
-                                       nfactors = 3, 
-                                       rotate = "varimax")$loadings))
+nfactors <- 3 # The number of factors to extract and rotate
+mloa <- qmethod(lipset[[1]], nfactors = 3, rotation = "varimax", 
+                   forced = TRUE)$loa
 mloa # Inspect the loadings
 # Invert the loadings if necessary:
 mloa[1] <- -mloa[1] # This example inverts the sign of the first factor 
@@ -45,7 +44,6 @@ rownames(mflagged) <- rownames(mloa)
 ```
 ##### 4. Run Q analysis with the modified loadings and/or flags
 ```{r}
-nfactors <- 3 # The number of factors to extract and rotate
 results <- qzscores(lipset[[1]], 
                   nfactors = nfactors, 
                   forced   = TRUE,
