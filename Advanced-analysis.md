@@ -10,7 +10,7 @@ data(lipset) # sample data
 library(qmethod)
 library(psych) # required to calculate the loadings
 ```
-##### 2. Calculate Q-sort factor loadings
+##### 2. Calculate (and manipulate) Q-sort factor loadings
 ```{r}
 loa <- as.data.frame(unclass(principal(lipset[[1]], 
                                        nfactors = 3, 
