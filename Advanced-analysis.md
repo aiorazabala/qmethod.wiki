@@ -49,8 +49,8 @@ nfactors <- 3 # The number of factors to extract and rotate
 results <- qzscores(lipset[[1]], 
                   nfactors = nfactors, 
                   forced   = TRUE,
-                  flagged  = mflagged, # modified flags in object 'mflagged'
-                  loa      = mloa) # modified loadings in object 'mloa'
+                  flagged  = mflagged, # modified flags in 'mflagged'
+                  loa      = mloa) # modified loadings in 'mloa'
 results # See your results
 ```
 
