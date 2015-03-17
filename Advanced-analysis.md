@@ -28,12 +28,12 @@ loa[1] <- -loa[1] # This example inverts the sign of the first factor
 # 3.a) Calculate automatic flagging and then modify any of the flags
 flagged <- qflag(loa = loa, nstat = 33)
 flagged # Inspect the automatic flags
-  # See how to print the loadings next to the flags here: 
-  # https://github.com/aiorazabala/qmethod/wiki/Cookbook#8-explore-the-factor-loadings
-
   # Modify flags
 flagged["FR9", 3] <- FALSE # This example eliminates the flag for Q-sort FR9 in factor 3
+```
+*Note: for a better inspection of flags, see how to print the loadings next to the flags [here](https://github.com/aiorazabala/qmethod/wiki/Cookbook#8-explore-the-factor-loadings)
 
+```{r}
 #- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 # 3.b) Generate a completely new matrix of flags
 flags1 <- c(FALSE, FALSE, TRUE, TRUE, TRUE, FALSE, FALSE, FALSE, FALSE)
