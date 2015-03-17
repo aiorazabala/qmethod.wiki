@@ -3,9 +3,7 @@ The function `qmethod()` runs the full analysis with the default loadings obtain
 To run more advanced analysis and assess the results at each step, the analysis may be done function by function.
 
 #### Manual manipulation of Q-sort loadings and/or manual flagging
-The following is sample code to run the analysis function by function.
-
-To adapt to your data, replace `lipset[[1]]` with your dataset, and adjust the value of `factors`.
+The following is sample code to run the analysis function by function. To adapt to your data, replace `lipset[[1]]` with your dataset, and adjust the value of `factors`.
 ##### 1. Load your data and the package
 ```{r}
 data(lipset) # Sample data
