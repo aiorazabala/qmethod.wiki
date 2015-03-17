@@ -11,9 +11,11 @@ library(qmethod)
 ```
 ##### 2. Calculate (and manipulate) Q-sort factor loadings
 ```{r}
-nfactors <- 3 # The number of factors to extract and rotate
-mloa <- qmethod(lipset[[1]], nfactors = 3, rotation = "varimax", 
-                   forced = TRUE)$loa
+factors <- 3 # The number of factors to extract and rotate
+mloa <- qmethod(lipset[[1]], 
+                nfactors = factors,
+                rotation = "varimax", 
+                forced = TRUE)$loa
 mloa # Inspect the loadings
 # Invert the loadings if necessary:
 mloa[1] <- -mloa[1] # This example inverts the sign of the first factor 
@@ -45,17 +47,17 @@ rownames(mflagged) <- rownames(mloa)
 ##### 4. Run Q analysis with the modified loadings and/or flags
 ```{r}
 results <- qzscores(lipset[[1]], 
-                  nfactors = nfactors, 
+                  nfactors = factors, 
                   forced   = TRUE,
                   flagged  = mflagged, # modified flags in 'mflagged'
-                  loa      = mloa) # modified loadings in 'mloa'
+                  loa      = mloa)     # modified loadings in 'mloa'
 results # See your results
 ```
 
 ##### 5. Calculate distinguishing and consensus statements
 ```{r}
 results[[8]] <- qdc(lipset[[1]], 
-                  nfactors = nfactors, 
+                  nfactors = factors, 
                   zsc      = results[[5]], 
                   sed      = as.data.frame(results[[7]][[3]]))
 names(results)[8] <- "qdc"
