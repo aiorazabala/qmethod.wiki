@@ -6,7 +6,7 @@ To run more advanced analysis and assess the results at each step, the analysis 
 The following is sample code to run the analysis step-by-step. To adapt to your data, replace `lipset[[1]]` with your dataset, and adjust the value of `nfactors` where necessary.
 ##### 1. Load your data and the package
 ```{r}
-data(lipset) # sample data
+data(lipset) # Sample data
 library(qmethod)
 ```
 ##### 2. Calculate (and manipulate) Q-sort factor loadings
@@ -20,7 +20,7 @@ mloa <- qmethod(lipset[[1]],
                 forced = TRUE)$loa
 mloa # Inspect the loadings
 # Invert the loadings if necessary:
-mloa[1] <- -mloa[1] # This example inverts the sign of the first factor 
+mloa[1] <- -mloa[1] # This example inverts the sign of the first factor, 
                     # replace 1 with the number of the factor to invert
 ```
 ##### 3. Manual flagging (either a. or b.)
@@ -51,8 +51,8 @@ rownames(mflagged) <- rownames(mloa)
 results <- qzscores(lipset[[1]], 
                   nfactors = factors, 
                   forced   = TRUE,
-                  flagged  = mflagged, # modified flags
-                  loa      = mloa)     # modified loadings
+                  flagged  = mflagged, # Modified flags
+                  loa      = mloa)     # Modified loadings
 results # See your results
 ```
 
