@@ -262,15 +262,16 @@ This is where you record raw Q-sorts, as prepared by participants.
 
 - Files named after the participant who provided the Q-sort (or a pseudonym), such as `JohnDoe.csv`
 - Files are `*.CSV`, or comma-separated values files, that can be produced in most spreadsheet editors.
-- As per `import.q.sorts` they start with the actual q sorts in the first line (no header).
+- As per the default of `import.q.sorts` (`header = TRUE`) they start a header of variable names in the first line.
+  Variable names are ignored by `import.q.sorts` but should be the rank orders (`"-3"` etc.) for consistency.
 - Columns are rank orders from the Q-sort (say, `-4` to `+4`), rows are (as in Q-sorts) meaningless, and cells include items by their *ID*s.
 
 A very simple file may look like this:
 
 ```
+"-1","0","1"  # this first line will be interpreted as variable names
 ,i01,
 i02,i03,i04
--1,0,1  # this last line and everything below it will be ignored
 ```
 
 
