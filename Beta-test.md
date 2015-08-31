@@ -4,9 +4,9 @@ To join the development, please consider our [guidelines](https://github.com/aio
 
 You are invited to **beta-test new features**:
 
-1. Explore the [issues](https://github.com/aiorazabala/qmethod/issues), [milestones](https://github.com/aiorazabala/qmethod/milestones) and open [pull requests](https://github.com/aiorazabala/qmethod/pulls) to find [**feature branch**](https://guides.github.com/introduction/flow/) you are interested in.
-  (Make sure to familiarize yourself with (Git)Hub first)
-2. Using the [`devtools`](https://cran.r-project.org/package=devtools) package, you can install such a feature branch version *directly from GitHub*, using the appropriate `repo` (or `pull) and `ref` (branch, commit or tag).
+1. Explore the [issues](https://github.com/aiorazabala/qmethod/issues), [milestones](https://github.com/aiorazabala/qmethod/milestones) and open [pull requests](https://github.com/aiorazabala/qmethod/pulls) to find a [**feature branch**](https://guides.github.com/introduction/flow/) you are interested in.
+  (Make sure to familiarize yourself with (Git)Hub first.)
+2. Using the [`devtools`](https://cran.r-project.org/package=devtools) package, you can install such a feature branch version *directly from GitHub*, using the appropriate `repo` (or `pull`) and `ref` (branch, commit or tag).
   For example, to install the version of pull request [97](https://github.com/aiorazabala/qmethod/pull/97) on visualization, manual rotation etc. you would run:
 
   ```r
@@ -14,6 +14,7 @@ You are invited to **beta-test new features**:
   install_github(repo = "maxheld83/qmethod", ref = "array-viz")
   library(qmethod)
   ```
+
 3. You can now use this feature branch version of `qmethod`.
 
 
@@ -24,10 +25,10 @@ Please notice:
 - Remember to stay up to date by frequently re-running the above command.
 
 
-To return to your previous version of `qmethod` from CRAN, run:
+To return to your previous, "safe" version of `qmethod` from CRAN, run:
 
 ```r
-detach("package:qmethod")
+remove.packages("qmethod")
 install.packages("qmethod")
 library("qmethod")
 ```
