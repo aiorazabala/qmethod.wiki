@@ -32,6 +32,5 @@ _(From the package reference manual)_
 
 ### Development
 
-The package has been developed by [Aiora Zabala](http://www.landecon.cam.ac.uk/directory/aiora-zabala), now with contributions by [Maximilian Held](http://www.maxheld.de/). 
-Further contributions are most welcome. 
-Please send us your questions or suggestions [by email](mailto:aiora.zabala@gmail.com) or post them on the [issue tracker](https://github.com/aiorazabala/qmethod/issues).
+The package has been created by [Aiora Zabala](http://www.landecon.cam.ac.uk/directory/aiora-zabala), and is now maintained by Aiora and [Max Held](http://www.maxheld.de/). 
+To contribute, read our [guidelines](https://github.com/aiorazabala/qmethod/blob/master/CONTRIBUTING.md) or post your suggestions on the [issue tracker](https://github.com/aiorazabala/qmethod/issues).
