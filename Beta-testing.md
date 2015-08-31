@@ -1,8 +1,10 @@
-`qmethod` is under active development, and fixes and additions are regularly [released here on GitHub](https://github.com/aiorazabala/qmethod/releases) and published on [CRAN](https://cran.r-project.org/web/packages/qmethod/index.html).
+`qmethod` is under active development, and fixes or additions are regularly [released here on GitHub](https://github.com/aiorazabala/qmethod/releases) and published on [CRAN](https://cran.r-project.org/web/packages/qmethod/index.html).
 
-To join the development, please consider our [guidelines](https://github.com/aiorazabala/qmethod/blob/master/CONTRIBUTING.md).
+To join development, please consider our [guidelines](https://github.com/aiorazabala/qmethod/blob/master/CONTRIBUTING.md).
 
-You are invited to **beta-test new features**:
+You are invited to **beta-test new features**.
+
+To do so:
 
 1. Explore the [issues](https://github.com/aiorazabala/qmethod/issues), [milestones](https://github.com/aiorazabala/qmethod/milestones) and open [pull requests](https://github.com/aiorazabala/qmethod/pulls) to find a [**feature branch**](https://guides.github.com/introduction/flow/) you are interested in.
   (Make sure to familiarize yourself with (Git)Hub first.)
