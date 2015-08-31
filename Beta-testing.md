@@ -7,6 +7,7 @@ You are invited to **beta-test new features**:
 1. Explore the [issues](https://github.com/aiorazabala/qmethod/issues), [milestones](https://github.com/aiorazabala/qmethod/milestones) and open [pull requests](https://github.com/aiorazabala/qmethod/pulls) to find a [**feature branch**](https://guides.github.com/introduction/flow/) you are interested in.
   (Make sure to familiarize yourself with (Git)Hub first.)
 2. Using the [`devtools`](https://cran.r-project.org/package=devtools) package, you can install such a feature branch version *directly from GitHub*, using the appropriate `repo` (or `pull`) and `ref` (branch, commit or tag).
+  (To learn how to install R, read the [cookbook](https://github.com/aiorazabala/qmethod/wiki/Cookbook)).
   For example, to install the version of pull request [97](https://github.com/aiorazabala/qmethod/pull/97) on visualization, manual rotation etc. you would run:
 
   ```r
