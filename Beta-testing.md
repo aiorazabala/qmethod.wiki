@@ -13,6 +13,7 @@ To do so:
   For example, to install the version of pull request [97](https://github.com/aiorazabala/qmethod/pull/97) on visualization, manual rotation etc. you would run:
 
   ```r
+  install.packages("devtools")  # if you don't have it yet
   library(devtools)
   install_github(repo = "maxheld83/qmethod", ref = "array-viz")
   library(qmethod)
