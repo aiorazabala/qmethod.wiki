@@ -157,7 +157,7 @@ round(results$loa, digits = 2)
 # See the flagged Q-sorts: those indicating 'TRUE'
 results$flag
 ```
-Additionally, you can print the loadings and the flags next to each other:
+Additionally, you can print the loadings and the flags next to each other: either use the function 'loa.and.flags' or adapt the following code.
 ```{r}
 # Replace the 'TRUE' values, with a star (*) for those Q-sorts flagged
 flag <- apply(results$flag, 2, as.character)
