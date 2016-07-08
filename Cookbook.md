@@ -138,7 +138,7 @@ mydata
 ### 7. Explore the correlations between Q-sorts
 ```{r}
 cor(mydata) 
-# Here you could choose the correlation method from either Pearson, 
+# Here you could choose the correlation method from either: Pearson, 
 # Kendall or Spearman (Pearson being the default option). 
 # See the help page for the function cor() for more details.
 ```
@@ -182,7 +182,7 @@ results$f_char$characteristics
 
 #### B. Screeplot
 ```{r}
-screeplot(prcomp(mydata, main = "Screeplot of unrotated factors"), 
+screeplot(prcomp(mydata), main = "Screeplot of unrotated factors", 
           type = "l")
 ```
 
