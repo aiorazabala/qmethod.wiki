@@ -138,7 +138,9 @@ mydata
 ### 7. Explore the correlations between Q-sorts
 ```{r}
 cor(mydata) 
-# Here you could choose the correlation method from either Pearson, Kendall or Spearman (Pearson being the default option). See the help page for the function cor() for more details
+# Here you could choose the correlation method from either Pearson, 
+# Kendall or Spearman (Pearson being the default option). 
+# See the help page for the function cor() for more details.
 ```
 
 ***
@@ -160,7 +162,8 @@ results$flag
 ```
 Additionally, you can print the loadings and the flags next to each other using the function `loa.and.flags`:
 ```{r}
-# Print the table of factor loadings with an indication of flags, as extracted from the object results$flag
+# Print the table of factor loadings with an indication of flags, 
+# as extracted from the object results$flag:
 loa.and.flags(results)
 ```
 
