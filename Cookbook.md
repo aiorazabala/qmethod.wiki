@@ -157,23 +157,9 @@ round(results$loa, digits = 2)
 # See the flagged Q-sorts: those indicating 'TRUE'
 results$flag
 ```
-Additionally, you can print the loadings and the flags next to each other: either use the function `loa.and.flags` or adapt the following code.
+Additionally, you can print the loadings and the flags next to each other using the function `loa.and.flags`:
 ```{r}
-# Replace the 'TRUE' values, with a star (*) for those Q-sorts flagged
-flag <- apply(results$flag, 2, as.character)
-flag[flag == "FALSE"] <- ""
-flag[flag == "TRUE"] <- "*"
-
-# Bind loadings and flags
-loa <- cbind(round(results$loa, digits=2), flag)
-
-# Reorder the columns
-nfactors <- ncol(results$loa)
-col.order <- as.vector(rbind((1:nfactors) + nfactors, 1:nfactors))
-loa <- loa[col.order]
-
-# See the table
-loa
+loa.and.flags(results)
 ```
 
 ***
