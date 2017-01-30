@@ -19,11 +19,11 @@ _(From the package reference manual)_
 
 ### Resources
 
-* The [package in CRAN, the R repository](http://cran.r-project.org/web/packages/qmethod/index.html)
-* The latest code of the package is on [this Github site](https://github.com/aiorazabala/qmethod)
-* The [package reference manual](http://cran.r-project.org/web/packages/qmethod/qmethod.pdf)
-* An introduction to the package, usage, and validation in [Zabala (2014)](http://journal.r-project.org/archive/2014-2/zabala.pdf)
 * A [cookbook of _qmethod_](https://github.com/aiorazabala/qmethod/wiki/Cookbook)
+* The [package in CRAN, the R repository](http://cran.r-project.org/web/packages/qmethod/index.html)
+* The [package reference manual](http://cran.r-project.org/web/packages/qmethod/qmethod.pdf)
+* The latest code of the package is on [this Github site](https://github.com/aiorazabala/qmethod)
+* An introduction to the package, usage, and validation in [Zabala (2014)](http://journal.r-project.org/archive/2014-2/zabala.pdf)
 * Suggested best practices in [data management](data-management) for Q studies
 * For those not familiar with R, see a [simple (beta) visual interface](https://github.com/aiorazabala/qmethod/wiki/Graphical-user-interface-for-qmethod-(beta)) to use either online (without installation) or offline
 
