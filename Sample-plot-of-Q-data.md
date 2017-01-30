@@ -22,7 +22,7 @@ results <- qmethod(lipset[[1]], nfactors = 3, rotation = "varimax")
 # Create a title for the plot
 title <- "Q method z-scores, 'lipset' dataset.
 Filled symbols indicate distinguishing statements.
-Statements ordered from most distinguising (top) to most consensus (bottom)"
+Statements ordered from most distinguishing (top) to most consensus (bottom)"
 
 # Plot into a PNG file
 png("qplot.png", 700, 600, family="Open Sans")
