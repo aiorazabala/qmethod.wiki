@@ -15,22 +15,25 @@ A statement can distinguish all factors, where all markers are very separated (e
 Sample code for this image:
 
 ```r 
+# Load data
 data(lipset)
-
+# Perform the Q analysis (extract with PCA, rotate three factors using varimax)
 results <- qmethod(lipset[[1]], nfactors = 3, rotation = "varimax")
-
+# Create a title for the plot
 title <- "Q method z-scores, 'lipset' dataset.
 Filled symbols indicate distinguishing statements.
 Statements ordered from most distinguising (top) to most consensus (bottom)"
 
-subtitle <- paste0("Three factors, PCA, varimax. Printed on ",
-                   Sys.Date())
-
 # Plot into a PNG file
 png("qplot.png", 700, 600, family="Open Sans")
-plot(results, main = title, sub = "", 
-     colours = c("#e41a1c",  "#377eb8", "#4daf4a"), 
-     xlim=c(-2.2, 2.2), cex=1.1, cex.axis=0.8, 
+plot(results, main = title,
+     # Specify colours for markers
+     colours = c("#e41a1c",  "#377eb8", "#4daf4a"),
+     # Specify range of x axis 
+     xlim=c(-2.2, 2.2), 
+     # Fine tune the font size
+     cex=1.1, cex.axis=0.8, 
+     # Print the legend at the bottom left
      leg.pos="bottomleft")
 dev.off()
 ```
