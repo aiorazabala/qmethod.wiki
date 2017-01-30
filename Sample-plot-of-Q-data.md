@@ -2,7 +2,7 @@ This is an example of what you can do with this package.
  
 The plot below allows the viewer to quickly identify which are the most distinguishing statements (at the top, e.g. statements 16 and 33) and which are of consensus (at the bottom, e.g. statements 20 and 17). 
 
-It shows, all in one: the z-scores for each statement and factor, the statements of consensus, the statements over which factors disagree most, and the distinguishing statements for each factor.
+It shows, all in one: the z-scores for each statement and factor, the statements of consensus (bottom), the statements over which factors disagree most (top), and the distinguishing statements for each factor (filled markers).
 
 
 ![](http://aiorazabala.net/wp-content/uploads/2017/01/qplot.png)
