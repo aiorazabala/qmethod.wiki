@@ -27,7 +27,7 @@ _(From the package reference manual)_
 * Suggested best practices in [data management](data-management) for Q studies
 * For those not familiar with R, see a [simple (beta) visual interface](https://github.com/aiorazabala/qmethod/wiki/Graphical-user-interface-for-qmethod-(beta)) to use either online (without installation) or offline
 
-![](http://az296.user.srcf.net/qmethod/1boxplot_orig.png)
+![](http://aiorazabala.net/wp-content/uploads/2017/01/qplot.png)
 
 
 ### Development
