@@ -33,7 +33,7 @@ This is an example of the capabilities of the package. The plot below allows the
 
 ![](http://aiorazabala.net/wp-content/uploads/2017/01/qplot.png)
 
-Distinguishing statements are those which z-score is significantly different across factors, in other words, those statements which markers in the plot are very separated. A statement can distinguish all factors, where all markers are very separated (e.g. statement 33) or it can distinguish one factor from the rest (e.g. the marker for statement 16 in factor 3 is very separated from the markers of the other two factors, which cluster together on the left hand side). See the sample code for this image here.
+Distinguishing statements are those which z-score is significantly different across factors, in other words, those statements which markers in the plot are very separated. A statement can distinguish all factors, where all markers are very separated (e.g. statement 33) or it can distinguish one factor from the rest (e.g. the marker for statement 16 in factor 3 is very separated from the markers of the other two factors, which cluster together on the left hand side). See the sample code for this image [here](https://github.com/aiorazabala/qmethod/wiki/Sample-code-for-Q-plot).
 
 
 ### Development
