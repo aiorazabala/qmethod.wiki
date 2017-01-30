@@ -20,9 +20,8 @@ data(lipset)
 # Perform the Q analysis (extract with PCA, rotate three factors using varimax)
 results <- qmethod(lipset[[1]], nfactors = 3, rotation = "varimax")
 # Create a title for the plot
-title <- "Q method z-scores, 'lipset' dataset.
-Filled symbols indicate distinguishing statements.
-Statements ordered from most distinguishing (top) to most consensus (bottom)"
+title <- "Sample data (lipset). Filled symbols indicate distinguishing statements.
+Statements are ordered from most distinguishing (top) to most consensus (bottom)"
 
 # Plot into a PNG file
 png("qplot.png", 700, 600, family="Open Sans")
@@ -30,9 +29,9 @@ plot(results, main = title,
      # Specify colours for markers
      colours = c("#e41a1c",  "#377eb8", "#4daf4a"),
      # Specify range of x axis 
-     xlim=c(-2.2, 2.2), 
+     xlim=c(-2.5, 2.5), 
      # Fine tune the font size
-     cex=1.1, cex.axis=0.8, 
+     cex=1.1, cex.axis=0.8, cex.main=1,
      # Print the legend at the bottom left
      leg.pos="bottomleft")
 dev.off()
