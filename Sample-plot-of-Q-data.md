@@ -5,7 +5,7 @@ The plot below allows the viewer to quickly identify which are the most distingu
 It shows, all in one: the z-scores for each statement and factor, the statements of consensus (bottom), the statements over which factors disagree most (top), and the distinguishing statements for each factor (filled markers).
 
 
-![](http://aiorazabala.net/wp-content/uploads/2017/01/qplot.png)
+![](http://aiorazabala.net/wp-content/uploads/2017/01/qplot-2.png)
 
 Distinguishing statements are those which z-score is significantly different across factors, in other words, those statements which markers in the plot are very separated. 
 
