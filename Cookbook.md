@@ -27,12 +27,12 @@ Note that there are also functions to aid the data collection and to organise la
 
 
 1. The table shall have the following structure: statements as rows, Q-sorts as columns, and the scores of each Q-sort for each statement in the cells (as in the image).
-![](http://az296.user.srcf.net/qmethod/csvfile.png)
+![](http://aiorazabala.net/wp-content/uploads/2019/01/csvfile.png)
 2. Export it into *.[CSV](http://en.wikipedia.org/wiki/Comma-separated_values) format, for example: `mydata.csv`. This format is most versatile and is the format used in this cookbook. Any other format is fine, as long as it can be imported in R.
  
 Alternatively, if you have introduced your data in [PQMethod](http://schmolck.userweb.mwn.de/qmethod/), find the *.DAT file of your project, e.g. `myproject.dat`, and use function `import.pqmethod` to import your data.
 
-**Notice**: If you *do not* have one synthetic table as above, but only individual, **raw** Q sorts, you can use the `import.q.sorts` function to build such a matrix with items as rows, and participants as columns.
+If you *do not* have one synthetic table as above, but only individual, **raw** Q sorts, you can use the `import.q.sorts` function to build such a matrix with items as rows, and participants as columns.
 For more information, see the page on [data management](data-management).
 
 ***
