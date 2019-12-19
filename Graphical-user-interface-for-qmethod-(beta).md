@@ -3,8 +3,8 @@ For those who are not familiar with R, there is a graphical user interface (GUI)
 ![](http://aiorazabala.net/qmethod-gui/Qmethod_Shiny_GUI2.png)
 
 Please note that the GUI has limitations with respect to the full package (See 'Technical notes' in the GUI).
-### [Go to online version](https://azabala.shinyapps.io/qmethod-gui/)
-### Install the offline version
+### [Go to online version (link to external site)](https://azabala.shinyapps.io/qmethod-gui/)
+### Install the offline version:
 Choose any of these two options to install the GUI on your computer:
 ***
 #### A. Copy and paste the following code in the R console
