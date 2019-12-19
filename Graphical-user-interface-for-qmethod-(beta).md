@@ -17,7 +17,7 @@ The graphical interface will open in your web browser.
 
 Once installed, to run it again follow these steps:
 * Open R
-* Copy and paste the code below (replace ```'C://Mypath'``` with the location of the folder ```qmethod-gui``` on your computer, e.g. if the folder is *C://My Documents/qmethod-gui/*, use ```setwd("C://My Documents")``` ).
+* Copy and paste the code below (replace ```'C://Mypath'``` with the location of the folder ```qmethod-gui``` on your computer, e.g. if the folder in your computer is *C://My Documents/qmethod-gui/*, use ```setwd("C://My Documents")``` ).
 ```{r}
 setwd("C://Mypath")   # 1. Set the location of the folder 'qmethod-gui'
 library(shiny)        # 2. Load the package
