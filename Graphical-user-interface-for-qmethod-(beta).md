@@ -28,8 +28,8 @@ runApp("qmethod-gui") # 3. Run the application
 #### B. Do the above steps manually
 1. Create a folder, e.g. ```qmethod-gui```
 2. Download these two files in the above folder:
-[http://aiorazabala.net/qmethod-gui/server.R](http://aiorazabala.net/qmethod-gui/server.R)
-[http://aiorazabala.net/qmethod-gui/ui.R](http://aiorazabala.net/qmethod-gui/ui.R)
+[server.R](http://aiorazabala.net/qmethod-gui/server.R) and
+[ui.R](http://aiorazabala.net/qmethod-gui/ui.R)
 3. Load the required library and run the application:
 ```{r}
 library(shiny)       
