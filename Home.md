@@ -30,7 +30,7 @@ _(From the package reference manual)_
 
 ### Development
 
-The package has been created by [Aiora Zabala](http://www.landecon.cam.ac.uk/directory/aiora-zabala), and is now maintained by Aiora and [Max Held](http://www.maxheld.de/). 
-To contribute, read our [guidelines](https://github.com/aiorazabala/qmethod/blob/master/CONTRIBUTING.md) or post your suggestions on the [issue tracker](https://github.com/aiorazabala/qmethod/issues).
+The package has been created by [Aiora Zabala](http://aiorazabala.net), with contributions from [Max Held](http://www.maxheld.de/). 
+To contribute, read the [guidelines](https://github.com/aiorazabala/qmethod/blob/master/CONTRIBUTING.md) or post your suggestions on the [issue tracker](https://github.com/aiorazabala/qmethod/issues).
 
 The package is free and open source. It has been thoroughly [tested an validated](http://journal.r-project.org/archive/2014-2/zabala.pdf). If you use it, please [cite it](https://cran.r-project.org/web/packages/qmethod/citation.html) in your work.
