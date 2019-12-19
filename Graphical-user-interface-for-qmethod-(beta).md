@@ -1,6 +1,6 @@
 For those who are not familiar with R, there is a graphical user interface (GUI) that can be used either online (without any installation required) or offline.
 
-![](http://aiorazabala.net/qmethod-gui/Qmethod_Shiny_GUI2.png)
+[![](http://aiorazabala.net/qmethod-gui/Qmethod_Shiny_GUI2.png)](https://azabala.shinyapps.io/qmethod-gui/)
 
 Please note that the GUI has limitations with respect to the full package (See 'Technical notes' in the GUI).
 ### [Go to online version (link to external site)](https://azabala.shinyapps.io/qmethod-gui/)
