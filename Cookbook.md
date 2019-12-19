@@ -27,7 +27,9 @@ Note that there are also functions to aid the data collection and to organise la
 
 
 1. The table shall have the following structure: statements as rows, Q-sorts as columns, and the scores of each Q-sort for each statement in the cells (as in the image).
+
 ![](http://aiorazabala.net/wp-content/uploads/2019/01/csvfile.png)
+
 2. Export it into *.[CSV](http://en.wikipedia.org/wiki/Comma-separated_values) format, for example: `mydata.csv`. This format is most versatile and is the format used in this cookbook. Any other format is fine, as long as it can be imported in R.
  
 Alternatively, if you have introduced your data in [PQMethod](http://schmolck.userweb.mwn.de/qmethod/), find the *.DAT file of your project, e.g. `myproject.dat`, and use function `import.pqmethod` to import your data.
@@ -58,7 +60,7 @@ Example of the R console.
 
 Copy the code below and paste it in the R console:
 
-```{r}
+```r
 install.packages("qmethod")
 ```
 
@@ -67,7 +69,7 @@ install.packages("qmethod")
 
 Copy the code below and paste it in the R console:
 
-```{r}
+```r
 library(qmethod)
 ```
 
@@ -78,7 +80,7 @@ library(qmethod)
 
 The working directory is where your files are located, and where your results and plots will be exported.
 
-```{r}
+```r
 setwd("your_path")
 ```
 
@@ -98,17 +100,17 @@ Below are examples of code, you will need to adapt those examples to your partic
 
 #### A. Import from CSV
 See `help(read.csv)` for help on additional arguments, such as whether the first row of your data is the name of the columns, etc.
-```{r}
+```r
 mydata <- read.csv("mydata.csv")
 ```
 
 #### B. Import from PQMethod
-```{r}
+```r
 mydata <- import.pqmethod("myproject.dat")
 ```
 
 #### C. Introduce it manually
-```{r}
+```r
 # Create one vector for each Q-sort:
 qsort1 <- c(-1,  0, -2,  0, -2, ...)
 qsort2 <- c(-1,  0, -1, -3,  2, ...)
@@ -125,7 +127,7 @@ For more information, see the page on [data management](data-management).
 
 ***
 Check that the data is correctly imported:
-```{r}
+```r
 # See the number of statements and of Q-sorts:
 dim(mydata)
 
@@ -136,7 +138,7 @@ mydata
 ***
 
 ### 7. Explore the correlations between Q-sorts
-```{r}
+```r
 cor(mydata) 
 # Here you could choose the correlation method from either: Pearson, 
 # Kendall or Spearman (Pearson being the default option). 
@@ -147,7 +149,7 @@ cor(mydata)
 
 ### 8. Explore the factor loadings
 This will help you decide whether to do automatic or manual flagging. For details on how to run the analysis with manual flagging or how to change the loadings, see [Advanced analysis](https://github.com/aiorazabala/qmethod/wiki/Advanced-analysis).
-```{r}
+```r
 # Run the analysis
 # Create an object called 'results', and put the output 
 # of the function 'qmethod' into this object
@@ -161,7 +163,7 @@ round(results$loa, digits = 2)
 results$flag
 ```
 Additionally, you can print the loadings and the flags next to each other using the function `loa.and.flags`:
-```{r}
+```r
 # Print the table of factor loadings with an indication of flags, 
 # as extracted from the object results$flag:
 loa.and.flags(results)
@@ -173,7 +175,7 @@ loa.and.flags(results)
 See more about the criteria to decide on the number of factors in [Watts & Stenner (2012, pp.105-110)](http://www.uk.sagepub.com/books/Book234368).
 
 #### A. Eigenvalues, total explained variability, and number of Q-sorts significantly loading
-```{r}
+```r
 results$f_char$characteristics
 # Column 'eigenvals': eigenvalues
 # Column 'expl_var':  percentage of explained variability
@@ -181,7 +183,7 @@ results$f_char$characteristics
 ```
 
 #### B. Screeplot
-```{r}
+```r
 screeplot(prcomp(mydata), main = "Screeplot of unrotated factors", 
           type = "l")
 ```
@@ -194,14 +196,14 @@ Once the final number of factors has been decided, run the analysis again.
 The method below uses 'varimax' rotation and Pearson coefficient for the initial correlation by default; you can change these in the arguments `rotation` and `cor.method` (see `help(qmethod)` for full details).
 
 #### A. Studies with forced distribution
-```{r}
+```r
 # Create an object called 'results', and put the output 
 # of the function 'qmethod' into this object:`
 results <- qmethod(mydata, nfactors = 3)
 ```
 
 #### B. Studies with non-forced distribution
-```{r}
+```r
 # Create a vector with the scores of the expected distribution
 distro <- c(-3, -3, -2, -2, -2, -1, -1, -1,  0, ... )
 
@@ -217,24 +219,24 @@ results <- qmethod(mydata, nfactors = 3,
 ### 11. Explore the results
 
 #### A. Summary: general characteristics and factor scores
-```{r}
+```r
 summary(results)
 ```
 
 #### B. Full results
 See details of all the objects in the results in [Zabala (2014, pp. 167)](http://journal.r-project.org/archive/2014-2/zabala.pdf).
-```{r}
+```r
 results
 ```
 
 #### C. Plot the z-scores for statements
 Statements are sorted from highest consensus (bottom) to highest disagreement (top).
-```{r}
+```r
 plot(results)
 ```
 
 #### D. Reorder the statements from highest to lowest scores for each factor
-```{r}
+```r
 # Put z-scores and factor scores together
 scores <- cbind(round(results$zsc, digits=2), results$zsc_n)
 nfactors <- ncol(results$zsc)
@@ -249,7 +251,7 @@ scores[order(scores$zsc_f1, decreasing = T), ]
 
 #### E. Explore the table of distinguishing and consensus statements
 See a detailed explanation of this table in [Zabala (2014, pp. 167-8)](http://journal.r-project.org/archive/2014-2/zabala.pdf).
-```{r}
+```r
 # Full table
 results$qdc
 
@@ -268,7 +270,7 @@ results$qdc[which(results$qdc$dist.and.cons == "Distinguishes f1 only"), ]
 ### 12. Export the results
 
 #### A. In R data format
-```{r}
+```r
 save(results, file = "myresults.Rdata")
 
 # Load them again
@@ -278,7 +280,7 @@ load("myresults.Rdata")
 #### B. Individual tables to be imported into a spreadsheet
 See all the tables in the results that can be exported in [Zabala (2014, pp. 167)](http://journal.r-project.org/archive/2014-2/zabala.pdf), or by looking at the structure of your results `str(results)`.
 
-```{r}
+```r
 # Table of z-scores:
 write.csv(results$zsc,   file = "zscores.csv")
 
@@ -290,12 +292,12 @@ write.csv(results$loa,   file = "loadings.csv")
 ```
 
 #### C. Report of all results (text file)
-```{r}
+```r
 export.qm(results, file = "myreport.txt", style = "R")
 ```
 
 #### D. Report of results (text file) with the structure of a [PQMethod](http://schmolck.userweb.mwn.de/qmethod/pqmanual.htm) report
 This is equivalent to the report in a *.LIS file.
-```{r}
+```r
 export.qm(results, file = "myreport-pqm.txt", style = "PQMethod")
 ```
