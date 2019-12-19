@@ -1,6 +1,6 @@
 For those who are not familiar with R, there is a graphical user interface (GUI) that can be used either online (without any installation required) or offline.
 
-![](http://az296.user.srcf.net/qmethod/gui.png)
+![](http://aiorazabala.net/Docs/qmethod/gui.png)
 
 Please note that the GUI has limitations with respect to the full package (See 'Technical notes' in the GUI).
 ### [Go to online version](https://azabala.shinyapps.io/qmethod-gui/)
@@ -9,7 +9,7 @@ Choose any of these two options to install the GUI on your computer:
 ***
 #### A. Copy and paste the following code in the R console
 ```{r}
-source('http://people.ds.cam.ac.uk/az296/qmethod-gui/qmethod-gui-install.R')
+source('http://aiorazabala.net/Docs/qmethod-gui/qmethod-gui-install.R')
 ```
 The graphical interface will open in your web browser.
 
@@ -28,8 +28,8 @@ runApp("qmethod-gui") # 3. Run the application
 #### B. Do the above steps manually
 1. Create a folder, e.g. ```qmethod-gui```
 2. Download these two files in the above folder:
-[http://people.ds.cam.ac.uk/az296/qmethod-gui/server.R](http://people.ds.cam.ac.uk/az296/qmethod-gui/server.R)
-[http://people.ds.cam.ac.uk/az296/qmethod-gui/ui.R](http://people.ds.cam.ac.uk/az296/qmethod-gui/ui.R)
+[http://aiorazabala.net/Docs/qmethod-gui/server.R](http://aiorazabala.net/Docs/qmethod-gui/server.R)
+[http://aiorazabala.net/Docs/qmethod-gui/ui.R](http://aiorazabala.net/Docs/qmethod-gui/ui.R)
 3. Load the required library and run the application:
 ```{r}
 library(shiny)       
