@@ -26,6 +26,7 @@ _(From the package reference manual)_
 * An introduction to the package, usage, and validation in [Zabala (2014)](http://journal.r-project.org/archive/2014-2/zabala.pdf)
 * Suggested best practices in [data management](data-management) for Q studies
 * For those not familiar with R, see a [simple (beta) visual interface](https://github.com/aiorazabala/qmethod/wiki/Graphical-user-interface-for-qmethod-(beta)) to use either online (without installation) or offline
+* Slides of a graduate introductory course on Q methodology: [session 1](http://aiorazabala.net/learnQ/Qmethod_AZ_slides_S2.pdf) and [session 2](http://aiorazabala.net/learnQ/Qmethod_AZ_slides_S2.pdf), including [a demo of online Q-sorting using HtmlQ](https://github.com/aproxima/htmlq)
 
 
 ### Development
