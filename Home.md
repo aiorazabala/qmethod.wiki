@@ -36,6 +36,6 @@ To contribute, read the [guidelines](https://github.com/aiorazabala/qmethod/blob
 
 The package is free and open source. It has been thoroughly [tested an validated](http://journal.r-project.org/archive/2014-2/zabala.pdf). If you use it, please [cite it](https://cran.r-project.org/web/packages/qmethod/citation.html) in your work.
 
-If you find the package and these resources useful, consider [supporting maintenance and further enhancements with a donation:](https://www.paypal.com/donate?hosted_button_id=GCMM9PTXPHNT8){target="_blank"}
+If you find the package and these resources useful, consider [supporting maintenance and further enhancements with a donation:](https://www.paypal.com/donate?hosted_button_id=GCMM9PTXPHNT8){:target="_blank"}
 
-[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?hosted_button_id=GCMM9PTXPHNT8){target="_blank"}
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?hosted_button_id=GCMM9PTXPHNT8){:target="_blank"}
