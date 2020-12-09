@@ -35,3 +35,6 @@ The package has been created by [Aiora Zabala](http://aiorazabala.net), with con
 To contribute, read the [guidelines](https://github.com/aiorazabala/qmethod/blob/master/CONTRIBUTING.md) or post your suggestions on the [issue tracker](https://github.com/aiorazabala/qmethod/issues).
 
 The package is free and open source. It has been thoroughly [tested an validated](http://journal.r-project.org/archive/2014-2/zabala.pdf). If you use it, please [cite it](https://cran.r-project.org/web/packages/qmethod/citation.html) in your work.
+
+If you find the package useful, consider supporting it [with a donation.](https://www.paypal.com/donate?hosted_button_id=GCMM9PTXPHNT8)
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?hosted_button_id=GCMM9PTXPHNT8)
