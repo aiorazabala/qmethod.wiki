@@ -38,4 +38,4 @@ The package is free and open source. It has been thoroughly [tested an validated
 
 If you find the package and these resources useful, consider [supporting maintenance and further enhancements with a donation:](https://www.paypal.com/donate?hosted_button_id=GCMM9PTXPHNT8)
 
-[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?hosted_button_id=GCMM9PTXPHNT8){:target="_blank"}
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate?hosted_button_id=GCMM9PTXPHNT8)
