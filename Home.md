@@ -39,22 +39,21 @@ The package is free and open source. It has been thoroughly [tested an validated
 Pathway of priority developments, should resources allow:
 
 - Enhance help pages/ warnings/ info:
-#367, 
-#307 (and close #95), 
-#269
+[#307](../../issues/307) (and close [#95](../../issues/95)), 
+[#269](../../issues/269)
 - Shiny GUI & usability
-#366, 
-#287, 
-#262, 
-#217, 
-#195, 
-#81, 
-#23
+[#366](../../issues/366),
+[#287](../../issues/287), 
+[#262](../../issues/262), 
+[#217](../../issues/217), 
+[#195](../../issues/195), 
+[#81](../../issues/81), 
+[#23](../../issues/23)
 - Dependencies:
-#347
+[#347](../../issues/347)
 - Compatibility with online Q-sort collection:
-#368, 
-#53
+[#368](../../issues/368), 
+[#53](../../issues/53)
 
 If you find the package and these resources useful, consider [supporting maintenance and further enhancements with a donation:](https://www.paypal.com/donate?hosted_button_id=GCMM9PTXPHNT8)
 
