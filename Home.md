@@ -42,6 +42,7 @@ Pathway of priority developments, should resources allow:
 [#307](../../issues/307) (and close [#95](../../issues/95)), 
 [#269](../../issues/269)
 - Shiny GUI & usability
+[#369](../../issues/369),
 [#366](../../issues/366),
 [#287](../../issues/287), 
 [#262](../../issues/262), 
