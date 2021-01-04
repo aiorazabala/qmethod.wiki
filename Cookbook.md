@@ -105,7 +105,7 @@ See `help(read.csv)` for help on additional arguments, such as whether the first
 ```r
 mydata <- read.csv("mydata.csv")
 
-# If needed, set the row names. For example, if the first column contains row names:
+# If needed, set the row names. For example, if the first column contains row names, use:
 # row.names(mydata) <- mydata[ ,1]
 # Then delete the first column, so that the matrix or data frame contains only numbers:
 # mydata[ ,1] <- NULL
