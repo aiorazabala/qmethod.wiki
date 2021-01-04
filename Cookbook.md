@@ -31,7 +31,9 @@ Note that there are also functions to aid the data collection and to organise la
 ![](http://aiorazabala.net/wp-content/uploads/2019/01/csvfile.png)
 
 2. Export it into *.[CSV](http://en.wikipedia.org/wiki/Comma-separated_values) format, for example: `mydata.csv`. This format is most versatile and is the format used in this cookbook. Any other format is fine, as long as it can be imported in R.
- 
+
+    _Note:_ For the analysis, the data should only contain numbers. Column A in the image above contains the names of rows and requires setting row names (e.g. using `row.names()`, as explained in [step 6A](https://github.com/aiorazabala/qmethod/wiki/Cookbook#a-import-from-csv) below). Row names are useful to navigate and interpret the results. However, if you want to skip setting row names, then delete any column containing row names.
+
 Alternatively, if you have introduced your data in [PQMethod](http://schmolck.userweb.mwn.de/qmethod/), find the *.DAT file of your project, e.g. `myproject.dat`, and use function `import.pqmethod` to import your data.
 
 If you *do not* have one synthetic table as above, but only individual, **raw** Q sorts, you can use the `import.q.sorts` function to build such a matrix with items as rows, and participants as columns.
@@ -102,6 +104,11 @@ Below are examples of code, you will need to adapt those examples to your partic
 See `help(read.csv)` for help on additional arguments, such as whether the first row of your data is the name of the columns, etc.
 ```r
 mydata <- read.csv("mydata.csv")
+
+# If needed, set the row names. For example, if the first column contains row names:
+# row.names(mydata) <- mydata[ ,1]
+# Then delete the first column, so that the matrix or data frame contains only numbers:
+# mydata[ ,1] <- NULL
 ```
 
 #### B. Import from PQMethod
@@ -126,7 +133,7 @@ You can use the functions `import.q.concourse`, `import.q.sorts`, `import.q.feed
 For more information, see the page on [data management](data-management).
 
 ***
-Check that the data is correctly imported:
+Check that the data are correctly imported:
 ```r
 # See the number of statements and of Q-sorts:
 dim(mydata)
