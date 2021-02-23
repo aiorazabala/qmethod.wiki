@@ -1,4 +1,6 @@
-Comprehensive reporting of the research study is important for transparency and reproducibility. The figure below illustrates the process of a Q study. The elements with dashes indicate important research decisions and can be used as a checklist for standard reporting.
+Comprehensive reporting of a research study is important for transparency and reproducibility. 
+
+The figure below illustrates the process of a Q study. The elements with dashes indicate important research decisions and can be used as a checklist for standardised reporting.
 
 
 [![Research process of Q methodology](https://www.ncbi.nlm.nih.gov/pmc/articles/instance/6849601/bin/COBI-32-1185-g001.jpg)](https://conbio.onlinelibrary.wiley.com/doi/full/10.1111/cobi.13123)
