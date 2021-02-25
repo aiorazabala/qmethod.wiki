@@ -39,23 +39,24 @@ The package is free and open source. It has been thoroughly [tested an validated
 
 Pathway of priority developments, should resources allow:
 
-- Enhance help pages/ warnings/ info:
-[#307](../../issues/307) (and close [#95](../../issues/95)), 
-[#269](../../issues/269)
-- Shiny GUI & usability
-[#369](../../issues/369),
-[#366](../../issues/366),
-[#287](../../issues/287), 
-[#262](../../issues/262), 
-[#217](../../issues/217), 
-[#195](../../issues/195), 
-[#81](../../issues/81), 
-[#23](../../issues/23)
-- Dependencies:
-[#347](../../issues/347)
-- Compatibility with online Q-sort collection:
-[#368](../../issues/368), 
-[#53](../../issues/53)
+- [X] Implement centroid extraction.
+- [X] Enhance help pages/ warnings/ info:
+[#307](https://github.com/aiorazabala/qmethod/issues/307) (and close [#95](https://github.com/aiorazabala/qmethod/issues/95)), 
+[#269](https://github.com/aiorazabala/qmethod/issues/269)
+- [ ] Shiny GUI & usability
+[#369](https://github.com/aiorazabala/qmethod/issues/369),
+[#366](https://github.com/aiorazabala/qmethod/issues/366),
+[#287](https://github.com/aiorazabala/qmethod/issues/287), 
+[#262](https://github.com/aiorazabala/qmethod/issues/262), 
+[#217](https://github.com/aiorazabala/qmethod/issues/217), 
+[#195](https://github.com/aiorazabala/qmethod/issues/195), 
+[#81](https://github.com/aiorazabala/qmethod/issues/81), 
+[#23](https://github.com/aiorazabala/qmethod/issues/23)
+- [ ] Dependencies:
+[#347](https://github.com/aiorazabala/qmethod/issues/347)
+- [ ] Compatibility with online Q-sort collection using [HTMLQ](https://github.com/aproxima/htmlq):
+  - [X] Import Q-sorts, [#368](https://github.com/aiorazabala/qmethod/issues/368), 
+  - [ ] Import Q-set, P-set data [#370](https://github.com/aiorazabala/qmethod/issues/370)
 
 If you find the package and these resources useful, consider [supporting maintenance and further enhancements with a donation:](https://www.paypal.com/donate?hosted_button_id=GCMM9PTXPHNT8)
 
