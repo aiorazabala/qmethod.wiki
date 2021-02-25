@@ -34,9 +34,9 @@ Note that there are also functions to aid the data collection and to organise la
 
     _Note:_ For the analysis, the data should only contain numbers. Column A in the image above contains the names of rows and requires setting row names (e.g. using `row.names()`, as explained in [step 6A](https://github.com/aiorazabala/qmethod/wiki/Cookbook#a-import-from-csv) below). Row names are useful to navigate and interpret the results. However, if you want to skip setting row names, then delete any column in the CSV containing them.
 
-Alternatively, if you have introduced your data in [PQMethod](http://schmolck.userweb.mwn.de/qmethod/), find the *.DAT file of your project, e.g. `myproject.dat`, and use function `import.pqmethod` to import your data.
+Alternatively, if you have introduced your data in [PQMethod](http://schmolck.userweb.mwn.de/qmethod/), find the *.DAT file of your project, e.g. `myproject.dat`, and use function `import.pqmethod()` to import your data.
 
-If you *do not* have one synthetic table as above, but only individual, **raw** Q sorts, you can use the `import.q.sorts` function to build such a matrix with items as rows, and participants as columns.
+If you *do not* have one synthetic table as above, but only individual, **raw** Q sorts, you can use the `import.q.sorts()` function to build such a matrix with items as rows, and participants as columns.
 For more information, see the page on [data management](data-management).
 
 ***
@@ -96,7 +96,7 @@ If you are using a GUI such as *R Studio*, you can set the working directory by 
 
 ### 6. Import your data into R
 
-You have a number of options, depending on the format of your data.
+There are a number of options, depending on the format of your data.
 
 Below are examples of code, you will need to adapt those examples to your particular file names etc. To import other formats not indicated below (such as SPSS, Excel, or Stata), see [Quick R](http://www.statmethods.net/input/importingdata.html).
 
@@ -145,21 +145,23 @@ mydata
 ***
 
 ### 7. Explore the correlations between Q-sorts
+You can choose the correlation method from either: Pearson, Kendall or Spearman (Pearson being the default option). 
+
+See the help page for the function `cor()` for more details.
+
 ```r
 cor(mydata) 
-# Here you could choose the correlation method from either: Pearson, 
-# Kendall or Spearman (Pearson being the default option). 
-# See the help page for the function cor() for more details.
 ```
 
 ***
 
 ### 8. Explore the factor loadings
 This will help you decide whether to do automatic or manual flagging. For details on how to run the analysis with manual flagging or how to change the loadings, see [Advanced analysis](https://github.com/aiorazabala/qmethod/wiki/Advanced-analysis).
+
 ```r
 # Run the analysis
 # Create an object called 'results', and put the output 
-# of the function 'qmethod' into this object
+# of the function 'qmethod()' into this object
 # (replace the number of factor 'nfactors' as necessary)
 results <- qmethod(mydata, nfactors = 3)
 
@@ -175,6 +177,8 @@ Additionally, you can print the loadings and the flags next to each other using 
 # as extracted from the object results$flag:
 loa.and.flags(results)
 ```
+Note the `qmethod()` function uses "PCA" `extraction` and "varimax" `rotation` by default, but these attributes can be changed easily (see `help(qmethod)` for full details).
+
 
 ***
 
@@ -200,7 +204,7 @@ screeplot(prcomp(mydata), main = "Screeplot of unrotated factors",
 ### 10. Run the final analysis
 Once the final number of factors has been decided, run the analysis again.
 
-The method below uses 'varimax' rotation and Pearson coefficient for the initial correlation by default; you can change these in the arguments `rotation` and `cor.method` (see `help(qmethod)` for full details).
+The method below uses by default Pearson coefficient for the initial correlation, "PCA" extraction and "varimax" rotation; you can change these in the arguments `extraction`, `rotation` and `cor.method` (see `help(qmethod)` for full details).
 
 #### A. Studies with forced distribution
 ```r
