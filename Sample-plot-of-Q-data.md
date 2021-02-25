@@ -19,6 +19,8 @@ Sample code for this image:
 data(lipset)
 # Perform the Q analysis (extract with PCA, rotate three factors using varimax)
 results <- qmethod(lipset[[1]], nfactors = 3, rotation = "varimax")
+plot(results)
+
 # Create a title for the plot
 title <- "Sample data (lipset). Filled symbols indicate distinguishing statements.
 Statements are ordered from most distinguishing (top) to most consensus (bottom)"
