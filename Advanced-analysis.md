@@ -1,4 +1,4 @@
-The function `qmethod()` runs the full analysis with the default loadings obtained from Principal Components Analysis and with automatic flagging.
+The function `qmethod()` runs the full analysis with the default loadings and with automatic flagging.
 
 To run more advanced analysis and assess the results at each step, you can run the analysis function by function.
 
@@ -15,9 +15,10 @@ factors <- 3 # The number of factors to extract and rotate
 # The following runs Q analysis and extracts the default
 # factor loadings only:
 mloa <- qmethod(lipset[[1]], 
-                nfactors = factors,
-                rotation = "varimax", # Can be replaced by "none"
-                forced = TRUE)$loa
+                nfactors   = factors,
+                extraction = "PCA", # Can be replaced by "centroid"
+                rotation   = "varimax", # Can be replaced by "none"
+                forced     = TRUE)$loa
 mloa # Inspect the loadings
 # Invert the loadings if necessary:
 mloa[1] <- -mloa[1] # This example inverts the sign of the first factor, 
@@ -25,7 +26,7 @@ mloa[1] <- -mloa[1] # This example inverts the sign of the first factor,
 ```
 ##### 3. Manual flagging (either a. or b.)
 ###### 3.a. Calculate automatic flagging and then modify any of the flags
-Note: for an easier inspection of flags, see how to print the loadings next to the flags [here](https://github.com/aiorazabala/qmethod/wiki/Cookbook#8-explore-the-factor-loadings).
+Note: for an easier inspection of flags, see how to print the loadings next to the flags [in Step 8 of the Cookbook](https://github.com/aiorazabala/qmethod/wiki/Cookbook#8-explore-the-factor-loadings).
 ```r
 mflagged <- qflag(loa = mloa, nstat = 33) # Automatic flagging
 mflagged # Inspect the automatic flags
@@ -38,9 +39,9 @@ mflagged["FR9", 3] <- FALSE # This example eliminates the flag
 ```r
 # Create a vector of flags for each factor
 # ('TRUE' for flagged Q-sorts):
-flags1 <- c(FALSE, FALSE, TRUE, TRUE, TRUE, FALSE, FALSE, FALSE, FALSE)
-flags2 <- c(TRUE, TRUE, FALSE, FALSE, FALSE, FALSE, FALSE, TRUE, FALSE)
-flags3 <- c(FALSE, FALSE, FALSE, FALSE, FALSE, TRUE, TRUE, FALSE, FALSE)
+flags1 <- c(FALSE, FALSE,  TRUE,  TRUE,  TRUE, FALSE, FALSE, FALSE, FALSE)
+flags2 <- c( TRUE,  TRUE, FALSE, FALSE, FALSE, FALSE, FALSE,  TRUE, FALSE)
+flags3 <- c(FALSE, FALSE, FALSE, FALSE, FALSE,  TRUE,  TRUE, FALSE, FALSE)
 # Bind the vectors together:
 mflagged <- data.frame(flags1, flags2, flags3)
 # Set the Q-sort names (not necessary, but useful):
