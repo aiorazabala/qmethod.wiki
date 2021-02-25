@@ -177,7 +177,7 @@ Additionally, you can print the loadings and the flags next to each other using 
 # as extracted from the object results$flag:
 loa.and.flags(results)
 ```
-Note the `qmethod()` function uses "PCA" `extraction` and "varimax" `rotation` by default, but these attributes can be changed easily (see `help(qmethod)` for full details).
+Note the `qmethod()` function uses "PCA" `extraction` and "varimax" `rotation` by default, but these attributes can be changed easily (see `help(qmethod)` for full details; attribute `extraction` in `qmethod` package versions >=1.7 only).
 
 
 ***
@@ -204,7 +204,7 @@ screeplot(prcomp(mydata), main = "Screeplot of unrotated factors",
 ### 10. Run the final analysis
 Once the final number of factors has been decided, run the analysis again.
 
-The method below uses by default Pearson coefficient for the initial correlation, "PCA" extraction and "varimax" rotation; you can change these in the arguments `extraction`, `rotation` and `cor.method` (see `help(qmethod)` for full details).
+The method below uses by default Pearson coefficient for the initial correlation, "PCA" extraction and "varimax" rotation; you can change these in the arguments `extraction`, `rotation` and `cor.method` (see `help(qmethod)` for full details; attribute `extraction` in `qmethod` package versions >=1.7 only).
 
 #### A. Studies with forced distribution
 ```r
