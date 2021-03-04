@@ -24,16 +24,16 @@ _(From the package reference manual)_
 * The [package reference manual](http://cran.r-project.org/web/packages/qmethod/qmethod.pdf)
 * The latest code of the package is on [this Github site](https://github.com/aiorazabala/qmethod)
 * An introduction to the package, usage, and validation in [Zabala (2014)](http://journal.r-project.org/archive/2014-2/zabala.pdf)
-* Suggested best practices in [data management](data-management) for Q studies
 * For those not familiar with R, see a [simple (beta) visual interface](https://github.com/aiorazabala/qmethod/wiki/Graphical-user-interface-for-qmethod-(beta)) to use either online (without installation) or offline
-* Slides of a graduate introductory course on Q methodology: [session 1](http://aiorazabala.net/learnQ/Qmethod_AZ_slides_S2.pdf) and [session 2](http://aiorazabala.net/learnQ/Qmethod_AZ_slides_S2.pdf), including a demo of online Q-sorting using [HtmlQ](https://github.com/aproxima/htmlq)
-* See also [recommendations to report Q studies](https://github.com/aiorazabala/qmethod/wiki/Reporting-a-Q-study), for transparency and to facilitate evidence review and reproducibility.
+* Introduction to Q methodology (slides of a graduate course): [session 1](http://aiorazabala.net/learnQ/Qmethod_AZ_slides_S2.pdf) and [session 2](http://aiorazabala.net/learnQ/Qmethod_AZ_slides_S2.pdf), including a demo of online Q-sorting using [HtmlQ](https://github.com/aproxima/htmlq)
+* Recommendations to [report Q studies](https://github.com/aiorazabala/qmethod/wiki/Reporting-a-Q-study), for transparency and to facilitate evidence review and reproducibility.
+* Suggested best practices in [data management](data-management) for Q studies
 
 
 ### Development
 
 The package has been created by [Aiora Zabala](http://aiorazabala.net), with contributions from [Max Held](http://www.maxheld.de/) and [Frans Hermans](https://www.researchgate.net/profile/Frans-Hermans-3). 
-To contribute, read the [guidelines](https://github.com/aiorazabala/qmethod/blob/master/CONTRIBUTING.md) or post your suggestions on the [issue tracker](https://github.com/aiorazabala/qmethod/issues).
+To contribute, read the [guidelines](https://github.com/aiorazabala/qmethod/blob/master/CONTRIBUTING.md), post your suggestions on the [issue tracker](https://github.com/aiorazabala/qmethod/issues), or email the author.
 
 The package is free and open source. It has been thoroughly [tested an validated](http://journal.r-project.org/archive/2014-2/zabala.pdf). If you use it, please [cite it](https://cran.r-project.org/web/packages/qmethod/citation.html) in your work.
 
