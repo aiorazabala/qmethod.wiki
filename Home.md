@@ -1,6 +1,6 @@
 ### _qmethod_, an R package to analyse Q methodology data
 
-Q is a methodology to study the distinct perspectives existing within a group, on a topic of interest.
+Q is a methodology to study the distinct perspectives existing within a group of people, on a topic of interest.
 It is used across disciplines. See further about the method in [http://qmethod.org/about](http://qmethod.org/about). See [an example of what you can do with this package](https://github.com/aiorazabala/qmethod/wiki/Sample-plot-of-Q-data).
 
 
