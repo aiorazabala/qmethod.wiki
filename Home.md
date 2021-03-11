@@ -46,15 +46,15 @@ Pathway of priority developments, should resources allow:
 - [ ] Shiny GUI & usability
 [#369](https://github.com/aiorazabala/qmethod/issues/369),
 [#366](https://github.com/aiorazabala/qmethod/issues/366),
-[#287](https://github.com/aiorazabala/qmethod/issues/287), 
-[#262](https://github.com/aiorazabala/qmethod/issues/262), 
+~[#287](https://github.com/aiorazabala/qmethod/issues/287)~, 
+~[#262](https://github.com/aiorazabala/qmethod/issues/262)~, 
 [#217](https://github.com/aiorazabala/qmethod/issues/217), 
 [#195](https://github.com/aiorazabala/qmethod/issues/195), 
-[#81](https://github.com/aiorazabala/qmethod/issues/81), 
+~[#81](https://github.com/aiorazabala/qmethod/issues/81)~, 
 [#23](https://github.com/aiorazabala/qmethod/issues/23)
 - [ ] Dependencies:
 [#347](https://github.com/aiorazabala/qmethod/issues/347)
-- [ ] Compatibility with online Q-sort collection using [HTMLQ](https://github.com/aproxima/htmlq):
+- [ ] Compatibility with online Q-sort collection using [HTMLQ](https://github.com/aproxima/htmlq) and [easy-HTMLQ](https://github.com/shawnbanasick/easy-htmlq) (also FlashQ):
   - [X] Import Q-sorts, [#368](https://github.com/aiorazabala/qmethod/issues/368), 
   - [ ] Import Q-set, P-set data [#370](https://github.com/aiorazabala/qmethod/issues/370)
 
