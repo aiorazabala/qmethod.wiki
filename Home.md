@@ -6,7 +6,7 @@ It is used across disciplines. See further about the method in [http://qmethod.o
 
 ### Overview
 
-This package performs the analysis of Q methodology data using principal components analysis and varimax rotation (replaceable by other rotations). See a [graphical interface (beta)](https://github.com/aiorazabala/qmethod/wiki/Graphical-user-interface-for-qmethod-(beta)).
+This package performs the analysis of Q methodology data. Options include different extraction methods (principal components analysis and centroid factor extraction) and rotation methods (none, varimax and other mathematical rotations). See a [graphical interface (beta)](https://github.com/aiorazabala/qmethod/wiki/Graphical-user-interface-for-qmethod-(beta)).
 
 _(From the package reference manual)_
 
