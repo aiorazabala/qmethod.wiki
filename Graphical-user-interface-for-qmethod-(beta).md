@@ -6,6 +6,9 @@ Please note that the GUI has limitations with respect to the full package (See '
 ### [Go to online version (link to external site)](https://azabala.shinyapps.io/qmethod-gui/)
 ### Install the offline version:
 Choose any of these two options to install the GUI on your computer:
+
+>>***Note: the GUI will be a function call in the next package release (version 1.8), so the following will become unnecessary.***
+
 ***
 #### A. Copy and paste the following code in the R console
 ```{r}
