@@ -52,8 +52,8 @@ Pathway of priority developments, should resources allow:
 [#195](https://github.com/aiorazabala/qmethod/issues/195), 
 ~[#81](https://github.com/aiorazabala/qmethod/issues/81)~, 
 [#23](https://github.com/aiorazabala/qmethod/issues/23)
-- [ ] Dependencies:
-[#347](https://github.com/aiorazabala/qmethod/issues/347)
+- [X] Dependencies:
+~[#347](https://github.com/aiorazabala/qmethod/issues/347)~
 - [ ] Compatibility with online Q-sort collection using [HTMLQ](https://github.com/aproxima/htmlq) and [easy-HTMLQ](https://github.com/shawnbanasick/easy-htmlq) (also FlashQ):
   - [X] Import Q-sorts, [#368](https://github.com/aiorazabala/qmethod/issues/368), 
   - [ ] Import Q-set, P-set data [#370](https://github.com/aiorazabala/qmethod/issues/370)
