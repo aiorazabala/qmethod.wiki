@@ -14,5 +14,7 @@ library(qmethod)
 runInterface()
 ```
 
+You might need to also install the `shiny` package that provides the interface, e.g. `install.packages("shiny")`.
+
 ***
 <sup>Are you looking for the manual way of installing the GUI? (for `qmethod` versions <1.8), [see the old instructions here](https://github.com/aiorazabala/qmethod/wiki/Graphical-User-Interface:-install-manually) (deprecated).</sup>
