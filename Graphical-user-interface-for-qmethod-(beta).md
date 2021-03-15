@@ -15,4 +15,4 @@ runInterface()
 ```
 
 ***
-Are you looking for the manual way of installing the GUI? (for `qmethod` versions <1.8), (see the old instructions here)[https://github.com/aiorazabala/qmethod/wiki/Graphical-User-Interface:-install-manually] (deprecated).
+<sup>Are you looking for the manual way of installing the GUI? (for `qmethod` versions <1.8), [see the old instructions here](https://github.com/aiorazabala/qmethod/wiki/Graphical-User-Interface:-install-manually) (deprecated).</sup>
